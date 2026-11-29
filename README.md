@@ -6,7 +6,7 @@ A static prototype of the BodhiArts website, made by Hypha. It is not the live s
 
 - The site is one page: `index.html`. Open it in a browser, or view it on GitHub Pages.
 - Languages: Traditional Chinese, Simplified Chinese and English. The visitor switches with the 繁 / 简 / EN buttons.
-- Photos and logo are from Ting Ting. The two venue photos (`assets/venue-*.jpg`) are from Auckland Council's bookings site and should be replaced with our own before launch.
+- Photos, logo and the Certified Iyengar Yoga Teacher mark are from Ting Ting. The two venue photos (`assets/venue-*.jpg`) are from Auckland Council's bookings site and should be replaced with our own before launch.
 - The booking form does not send anything yet. At launch it will send to bodhiarts.yoga@gmail.com.
 - The page is set to noindex, so search engines don't list it.
 
@@ -24,4 +24,5 @@ node build.js ../index.html
 
 - The year she started Iyengar yoga (2013 or 2014) and the year she was certified (Level 1, per Iyengar Yoga NZ)
 - Her new self-introduction, which replaces the draft from Four Winds Yoga
-- Blog articles. The blog page currently shows layout samples.
+- More blog articles (the first one, "The Wonder of Water", is up)
+- Instagram: she has none yet. Once it exists, link it next to Facebook.
