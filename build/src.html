@@ -120,7 +120,9 @@ p{margin:0 0 16px;max-width:66ch}
 .hero-copy{text-align:center;padding:150px 24px 88px;margin:auto auto 0;max-width:980px}
 .hero-copy h1,.banner h1{color:#fff;font-weight:800;text-shadow:0 2px 18px rgba(0,0,0,.25)}
 :root[lang="zh-Hant"] .hero-copy h1,:root[lang="zh-Hant"] .banner h1{font-weight:400;-webkit-text-stroke:.6px #fff}
-.hero-copy .sub{font-size:19px;font-weight:600;letter-spacing:.05em;margin:22px auto 34px;max-width:none;text-shadow:0 1px 10px rgba(0,0,0,.3)}
+.hero-copy h1{font-size:clamp(28px,3.4vw,48px);line-height:1.35}
+.hero-copy .by{margin:14px auto 0;font-size:17px;font-weight:600;letter-spacing:.06em;color:#fff;opacity:.92;text-shadow:0 1px 10px rgba(0,0,0,.3)}
+.hero-copy .sub{font-size:19px;font-weight:600;letter-spacing:.05em;line-height:1.7;margin:26px auto 34px;max-width:none;text-shadow:0 1px 10px rgba(0,0,0,.3)}
 .hero-acts{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
 .photo-note{position:absolute;right:20px;top:110px;font-size:12px;letter-spacing:.04em;background:rgba(22,30,25,.5);padding:4px 10px;border-radius:999px;color:#eef2ee}
 
@@ -376,7 +378,8 @@ a.post:hover{transform:translateY(-3px);box-shadow:0 14px 30px rgba(22,30,25,.1)
   .top.open .lang button[aria-pressed="true"]{background:var(--ink);color:#fff}
   .hero{margin:8px;border-radius:20px;min-height:calc(100svh - 70px)}
   .hero-copy{padding:140px 16px 48px}
-  .hero-copy h1{font-size:36px}
+  .hero-copy h1{font-size:25px}
+  .hero-copy .by{font-size:15px}
   .hero-copy .sub{font-size:16px;margin:16px auto 24px}
   .hero-acts .btn{width:100%}
   .photo-note{top:auto;bottom:12px;right:12px}
@@ -435,8 +438,9 @@ a.post:hover{transform:translateY(-3px);box-shadow:0 14px 30px rgba(22,30,25,.1)
   <div class="hero">
     <img src="assets/hero.jpg" alt="" fetchpriority="high" style="object-position:50% 70%">
     <div class="hero-copy">
-      <h1><span class="zh">用中文，<br>把艾扬格瑜伽讲清楚</span><span class="en">Iyengar yoga,<br>explained in Mandarin &amp; English</span></h1>
-      <p class="sub"><span class="zh">奥克兰 New Lynn · 小班团体课 · 私教课 · 辅具全部提供</span><span class="en">New Lynn, Auckland · Small group classes · Private classes · All props provided</span></p>
+      <h1><span class="zh">“瑜伽是透过对身体的理解，<br>进而达到自我觉知与实现。”</span><span class="en">“Yoga is self-realization through<br>understanding of the body.”</span></h1>
+      <p class="by">— B.K.S. Iyengar</p>
+      <p class="sub"><span class="zh">中英双语教学的瑜伽课。</span><span class="en">Yoga classes practiced in bilingual (Mandarin &amp; English).</span><br><span class="zh">奥克兰 New Lynn · 小班团体课 · 私教课 · 辅具全部提供</span><span class="en">New Lynn, Auckland · Small group classes · Private classes · All props provided</span></p>
       <div class="hero-acts">
         <a class="btn btn-primary" href="#/book"><span class="zh">预约第一堂课</span><span class="en">Book a first class</span><svg viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9h12M10 4l5 5-5 5"/></svg></a>
         <a class="btn btn-ghost" href="#/classes"><span class="zh">看上课时间</span><span class="en">Class times</span></a>
