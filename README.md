@@ -6,7 +6,7 @@ A static prototype of the BodhiArts website, made by Hypha. It is not the live s
 
 - The site is one page: `index.html`. Open it in a browser, or view it on GitHub Pages.
 - Languages: Traditional Chinese, Simplified Chinese and English. The visitor switches with the 繁 / 简 / EN buttons.
-- Photos, logo and the Certified Iyengar Yoga Teacher mark are from Ting Ting. The two venue photos (`assets/venue-*.jpg`) are from Auckland Council's bookings site and should be replaced with our own before launch.
+- Photos (including the community centre and classroom photos), logo and the Certified Iyengar Yoga Teacher mark are from Ting Ting.
 - The booking form does not send anything yet. At launch it will send to bodhiarts.yoga@gmail.com.
 - The page is set to noindex, so search engines don't list it.
 
