@@ -20,9 +20,10 @@ npm install
 node build.js ../index.html
 ```
 
+Preview locally with `node build/serve.js . 5178` from the site folder.
+
 ## Still to confirm with Ting Ting
 
-- The year she was certified (Level 1, per Iyengar Yoga NZ). She started Iyengar yoga in 2014.
-- Her new self-introduction, which replaces the draft from Four Winds Yoga
+- Chinese versions of the lineage section (Peter Thomson and Suzi Carson bios are English only for now)
 - More blog articles (the first one, "The Wonder of Water", is up)
 - Instagram: she has none yet. Once it exists, link it next to Facebook.

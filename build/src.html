@@ -237,6 +237,24 @@ p{margin:0 0 16px;max-width:66ch}
 .timeline li::before{content:"";position:absolute;left:-5px;top:9px;width:9px;height:9px;border-radius:50%;background:var(--bg);border:1.5px solid var(--ink-3)}
 .timeline li.now::before{background:var(--accent);border-color:var(--accent)}
 .timeline b{display:block;color:var(--ink);font-size:15px;font-weight:700}
+.prose p.closing{color:var(--ink);font-weight:700;font-size:20px;margin-top:28px}
+.lineage-sec{padding-top:24px}
+.lineage-sec .wrap{max-width:860px}
+.lineage-title{text-align:center;font-size:clamp(26px,2.6vw,38px);margin:0 0 32px}
+.lineage{list-style:none;margin:0 auto;padding:0;max-width:620px}
+.lineage li{position:relative;text-align:center;background:#e8eee6;border:1.5px solid #9aae9c;border-radius:16px;padding:18px 20px;margin-bottom:44px}
+.lineage li:nth-child(2){background:#e3eae1}.lineage li:nth-child(3){background:#dee7dc}.lineage li:nth-child(4){background:#d9e3d6}
+.lineage li.us{background:#d0ddcb;margin-bottom:0}
+.lineage li:not(:last-child)::after{content:"";position:absolute;left:50%;bottom:-36px;width:1.5px;height:26px;background:#7f957f}
+.lineage li:not(:last-child)::before{content:"";position:absolute;left:calc(50% - 6px);bottom:-37px;width:10px;height:10px;border-right:1.5px solid #7f957f;border-bottom:1.5px solid #7f957f;transform:rotate(45deg)}
+.lineage b{display:block;font-size:clamp(22px,2.2vw,30px);color:var(--forest);line-height:1.3}
+.lineage span{display:block;color:var(--ink-2);font-size:16px;margin-top:4px}
+.lineage-note{text-align:center;font-size:14px;color:var(--ink-3);margin:22px auto 0}
+.teacher-bios{display:grid;grid-template-columns:1fr 1fr;gap:28px;margin-top:56px}
+.teacher-bio{background:var(--card);border-radius:20px;padding:28px 30px}
+.teacher-bio h3{margin:0 0 12px;font-size:22px}
+.teacher-bio p{color:var(--ink-2);font-size:16.5px}
+@media (max-width:760px){.teacher-bios{grid-template-columns:1fr}.lineage li{margin-bottom:40px}}
 
 /* classes page */
 .class-row{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,5fr) minmax(0,3fr);gap:56px;padding:52px 0;border-top:1px solid var(--line);align-items:start}
@@ -562,12 +580,108 @@ a.post:hover{transform:translateY(-3px);box-shadow:0 14px 30px rgba(22,30,25,.1)
   </div></div>
   <section class="sec"><div class="wrap about-grid">
     <div class="prose">
-      <p class="draft"><span class="zh">初稿：取自 Four Winds Yoga 网站上老师的英文介绍，等老师写好新版本后替换。</span><span class="en">Draft: based on Ting Ting's bio on the Four Winds Yoga site, to be replaced with her new version.</span></p>
-      <h2><span class="zh">Ting Ting 老师</span><span class="en">Ting Ting Lee</span></h2>
-      <p><span class="zh">Ting Ting 来自台湾，2006 年起定居新西兰。打击乐一直是她生活的一部分，她在乐团担任鼓手，也学习和演奏爵士鼓。</span><span class="en">Ting Ting is originally from Taiwan and has called New Zealand home since 2006. Being a percussionist in music bands has featured throughout most of her life, along with the study and practice of jazz drumming.</span></p>
-      <p><span class="zh">女儿出生后不久，她的骶髂关节受了伤，也因此在 2014 年认识了艾扬格瑜伽，从此深深着迷。</span><span class="en">After the birth of her daughter, and a sacroiliac injury that soon followed, she was introduced to Iyengar yoga in 2014 and has been enthralled ever since.</span></p>
-      <blockquote><p><span class="zh">“2017 年，我以教师培训生的身份加入 Four Winds Yoga。艾扬格瑜伽让我能稳稳站在乐器后面完成整场演出，我也知道自己能专注，并帮助身边的乐手做到一样。带着这份心意，我决定把生活投入瑜伽和瑜伽教学。”</span><span class="en">“I was introduced to the Four Winds Yoga community in 2017 as a teacher trainee. Iyengar yoga has supported me to stand behind my instruments throughout my performance, knowing that I can focus and help my fellow musicians to do the same. With my desire and heart, I decided to dedicate my life to yoga and yoga teaching.”</span></p></blockquote>
-      <p><span class="zh">她也为华人社区教中文瑜伽课。现在以<strong>小班和私教</strong>为主，让每一位学生都能被照顾到，同时自己也持续受训、进修。</span><span class="en">She also teaches yoga in Mandarin for the Chinese community. She keeps to <strong>small groups and private classes</strong>, so every student gets proper attention, while continuing her own training.</span></p>
+      <div class="tc lang-block">
+      <h2>我的瑜伽旅程、練習與初心</h2>
+      <p>我的瑜伽旅程始於2004年的阿斯坦加瑜伽（Ashtanga Yoga），並於2014年在Vanessa Greenwood老師的引領下，開始接觸艾揚格瑜伽（Iyengar Yoga）。</p>
+      <p>身為一名音樂工作者與打擊樂演奏者，最初吸引我練習瑜伽的，是它讓我更深入地感受身體與神經系統之間的連結，幫助我在舞台演出時保持內心的平靜，同時也舒緩了長期困擾我的薦髂關節疼痛。</p>
+      <p>然而，隨著練習的深入，瑜伽對我而言，早已超越了身體層面的鍛鍊，逐漸成為一段自我探索、內在轉化與生命成長的旅程。</p>
+      <p>在這個不斷要求我們向外付出的世界裡，瑜伽體式的練習，給予我一個珍貴的機會，讓我回到自己、感受自己，並滋養自己的內在生命。</p>
+
+      <h2>我的老師與傳承</h2>
+      <p>2017年9月，我開始跟隨Four Winds Yoga的Suzi Carson老師接受艾揚格瑜伽師資培訓。她對瑜伽的熱情、堅定的信念，以及對艾揚格瑜伽傳統與教學品質毫不妥協的態度，深深地啟發了我。</p>
+      <p>資深艾揚格瑜伽老師Peter Thomson對人體能量線的探索，也與我在中華文化中對「氣」的理解產生了深刻的共鳴。他敏銳的觀察力，以及對人體細微連結的洞察，讓我不斷重新認識身體，也持續啟發著我的練習與教學。</p>
+      <p>經歷疫情期間數次考核的延宕與挑戰，我終於在2023年於紐西蘭基督城取得艾揚格瑜伽Level 1國際師資認證。這段歷程讓我體會到，真正的成長不僅在於最終的成就，更在於面對困難時，依然願意堅持前行的心。</p>
+
+      <h2>音樂與瑜伽的藝術</h2>
+      <p>身為音樂家與音樂教育工作者，我深知任何技巧的養成，都來自持續的練習、自律、耐心與專注的聆聽。</p>
+      <p>瑜伽亦是如此。</p>
+      <p>如同音樂家透過練習培養對節奏、聲音與和諧的敏銳度，瑜伽練習者也透過體式，逐漸培養對身體、呼吸與心念的覺察。</p>
+      <p>當技巧透過練習逐漸成熟，身體的動作變得細緻，內在的感知更加清晰，心也隨之找到平衡、寧靜與喜悅。</p>
+      <p>對我而言，音樂與瑜伽都是生活藝術的展現。</p>
+
+      <h2>我的瑜伽教學理念</h2>
+      <p>身體是一個整體。唯有當身體合而為一，我們才能真正建立身、心與靈之間的連結。</p>
+      <p>透過瑜伽體式的練習，我們學習讓身體的每一個部分相互協調、彼此連結。當身體逐漸走向和諧，內心也能慢慢回歸平靜，進而觸及自己的心與靈魂。</p>
+      <p>我的教學秉持傳統艾揚格瑜伽的精神，重視精準、順位、自律、覺察與韌性。</p>
+      <p>我的教學或許有些嚴謹，但這份嚴謹源自於關懷，以及對每一位練習者成長潛能的信任。</p>
+      <p>我相信，韌性是生命中不可或缺的力量。透過瑜伽，我們不僅學習如何面對身體的限制，更學習如何以耐心、勇氣與清明的心，面對人生中的各種挑戰。</p>
+      <p>當我們的內在擁有平靜，這份平靜也將自然地向外延伸，影響我們身邊的人與世界。</p>
+
+      <h2>BodhiArts Yoga 的初心</h2>
+      <p>Bodhi源自梵文，意為「覺醒」與「覺悟」。菩提樹象徵智慧、清明與精神上的成長，而菩提葉由紅轉綠的過程，對我而言，也象徵著人類內在意識逐漸成熟與轉化的歷程。</p>
+      <p>BodhiArts Yoga的創立，源自於我的一個信念：</p>
+      <p>覺醒與覺悟，是一門心靈的藝術。</p>
+      <p>我希望透過BodhiArts Yoga，以中文與英文分享傳統艾揚格瑜伽的智慧，跨越語言與文化的界線，讓更多人有機會接觸這門深刻的生命藝術。</p>
+      <p>我期盼瑜伽能成為每個人生活教育的一部分。它不僅是一種促進身體健康的運動，更是一門培養心性、滋養靈魂、建立韌性與創造內在和平的藝術。</p>
+      <p>自我探索的旅程，不需要從任何偉大的事情開始，而是從覺察自己此刻如何存在、如何站立於這個世界開始。</p>
+      <p class="closing">讓我們，從站穩自己的雙腳開始。</p>
+      </div>
+      <div class="zh lang-block">
+      <h2>我的瑜伽旅程、练习与初心</h2>
+      <p>我的瑜伽旅程始于2004年的阿斯坦加瑜伽（Ashtanga Yoga），并于2014年在Vanessa Greenwood老师的引领下，开始接触艾扬格瑜伽（Iyengar Yoga）。</p>
+      <p>身为一名音乐工作者与打击乐演奏者，最初吸引我练习瑜伽的，是它让我更深入地感受身体与神经系统之间的连结，帮助我在舞台演出时保持内心的平静，同时也舒缓了长期困扰我的荐髂关节疼痛。</p>
+      <p>然而，随着练习的深入，瑜伽对我而言，早已超越了身体层面的锻炼，逐渐成为一段自我探索、内在转化与生命成长的旅程。</p>
+      <p>在这个不断要求我们向外付出的世界里，瑜伽体式的练习，给予我一个珍贵的机会，让我回到自己、感受自己，并滋养自己的内在生命。</p>
+
+      <h2>我的老师与传承</h2>
+      <p>2017年9月，我开始跟随Four Winds Yoga的Suzi Carson老师接受艾扬格瑜伽师资培训。她对瑜伽的热情、坚定的信念，以及对艾扬格瑜伽传统与教学品质毫不妥协的态度，深深地启发了我。</p>
+      <p>资深艾扬格瑜伽老师Peter Thomson对人体能量线的探索，也与我在中华文化中对“气”的理解产生了深刻的共鸣。他敏锐的观察力，以及对人体细微连结的洞察，让我不断重新认识身体，也持续启发着我的练习与教学。</p>
+      <p>经历疫情期间数次考核的延宕与挑战，我终于在2023年于纽西兰基督城取得艾扬格瑜伽Level 1国际师资认证。这段历程让我体会到，真正的成长不仅在于最终的成就，更在于面对困难时，依然愿意坚持前行的心。</p>
+
+      <h2>音乐与瑜伽的艺术</h2>
+      <p>身为音乐家与音乐教育工作者，我深知任何技巧的养成，都来自持续的练习、自律、耐心与专注的聆听。</p>
+      <p>瑜伽亦是如此。</p>
+      <p>如同音乐家透过练习培养对节奏、声音与和谐的敏锐度，瑜伽练习者也透过体式，逐渐培养对身体、呼吸与心念的觉察。</p>
+      <p>当技巧透过练习逐渐成熟，身体的动作变得细致，内在的感知更加清晰，心也随之找到平衡、宁静与喜悦。</p>
+      <p>对我而言，音乐与瑜伽都是生活艺术的展现。</p>
+
+      <h2>我的瑜伽教学理念</h2>
+      <p>身体是一个整体。唯有当身体合而为一，我们才能真正建立身、心与灵之间的连结。</p>
+      <p>透过瑜伽体式的练习，我们学习让身体的每一个部分相互协调、彼此连结。当身体逐渐走向和谐，内心也能慢慢回归平静，进而触及自己的心与灵魂。</p>
+      <p>我的教学秉持传统艾扬格瑜伽的精神，重视精准、顺位、自律、觉察与韧性。</p>
+      <p>我的教学或许有些严谨，但这份严谨源自于关怀，以及对每一位练习者成长潜能的信任。</p>
+      <p>我相信，韧性是生命中不可或缺的力量。透过瑜伽，我们不仅学习如何面对身体的限制，更学习如何以耐心、勇气与清明的心，面对人生中的各种挑战。</p>
+      <p>当我们的内在拥有平静，这份平静也将自然地向外延伸，影响我们身边的人与世界。</p>
+
+      <h2>BodhiArts Yoga 的初心</h2>
+      <p>Bodhi源自梵文，意为“觉醒”与“觉悟”。菩提树象征智慧、清明与精神上的成长，而菩提叶由红转绿的过程，对我而言，也象征着人类内在意识逐渐成熟与转化的历程。</p>
+      <p>BodhiArts Yoga的创立，源自于我的一个信念：</p>
+      <p>觉醒与觉悟，是一门心灵的艺术。</p>
+      <p>我希望透过BodhiArts Yoga，以中文与英文分享传统艾扬格瑜伽的智慧，跨越语言与文化的界线，让更多人有机会接触这门深刻的生命艺术。</p>
+      <p>我期盼瑜伽能成为每个人生活教育的一部分。它不仅是一种促进身体健康的运动，更是一门培养心性、滋养灵魂、建立韧性与创造内在和平的艺术。</p>
+      <p>自我探索的旅程，不需要从任何伟大的事情开始，而是从觉察自己此刻如何存在、如何站立于这个世界开始。</p>
+      <p class="closing">让我们，从站稳自己的双脚开始。</p>
+      </div>
+      <div class="en lang-block">
+      <h2>My Journey, My Practice, My Purpose</h2>
+      <p>My journey into yoga began with Ashtanga Yoga in 2004, before discovering Iyengar Yoga in 2014 under the guidance of Vanessa Greenwood. As a musician and percussionist, I was initially drawn to yoga for its ability to deepen my awareness of the relationship between my body and nervous system, calm my mind during stage performances, and alleviate sacroiliac joint pain. Over time, however, yoga became something far more meaningful — a journey of self-discovery, inner transformation and personal growth.</p>
+      <p>In a world that constantly asks us to give, the practice of āsana offers me a precious opportunity to turn inwards, reconnect with myself and nurture my inner being.</p>
+
+      <h2>My Teachers and Lineage</h2>
+      <p>In September 2017, I began my Iyengar Yoga teacher training under Suzi Carson at Four Winds Yoga. Her passion, unwavering commitment and uncompromising dedication to the integrity of the Iyengar method deeply inspired me.</p>
+      <p>My learning has also been profoundly influenced by senior Iyengar Yoga teacher Peter Thomson. His exploration of energy lines within the body resonates deeply with my Chinese cultural understanding of Qi (氣) — the concept of vital energy. His remarkable observational ability and sensitivity to the subtle relationships within the body continue to inspire my practice and teaching.</p>
+      <p>My journey towards certification was a lesson in patience, perseverance and resilience. Following several disruptions caused by the pandemic, I finally achieved my Level 1 Iyengar Yoga teaching certification in Christchurch in 2023. The journey itself taught me that growth is not always measured by achievement, but by our willingness to continue.</p>
+
+      <h2>The Art of Music and Yoga</h2>
+      <p>As a musician and music educator, I understand that skill is cultivated through consistent practice, discipline, patience and attentive listening. I bring these same principles into my yoga practice and teaching.</p>
+      <p>Just as a musician develops sensitivity to rhythm, harmony and sound, a yoga practitioner develops sensitivity to the body, breath and mind. Through dedicated practice, physical actions gradually become more refined, awareness deepens, and the mind discovers a sense of balance, stillness and joy.</p>
+      <p>Both music and yoga are, to me, expressions of the art of living.</p>
+
+      <h2>My Teaching Philosophy</h2>
+      <p>The body is one. Through the unity of the body, we discover the connection between mind, heart and soul.</p>
+      <p>I believe that the practice of āsana is a pathway towards experiencing this unity. When the different parts of the body learn to work harmoniously together, we begin to discover a deeper sense of inner connection.</p>
+      <p>My teaching is rooted in the traditional Iyengar Yoga method, emphasising precision, alignment, discipline, awareness and resilience. While my approach may be firm at times, it is guided by care and a genuine belief in each individual’s potential for growth.</p>
+      <p>I believe that resilience is an essential quality in life. Through yoga, we learn not only how to work with our physical limitations, but also how to face challenges with patience, courage and clarity of mind.</p>
+      <p>When we cultivate peace within ourselves, that peace can naturally extend into the world around us.</p>
+
+      <h2>The Meaning Behind BodhiArts Yoga</h2>
+      <p>The Sanskrit word Bodhi means awakening or enlightenment. The Bodhi tree symbolises wisdom, clarity and spiritual growth. To me, the gradual transformation of its leaves from red to green reflects the continuous evolution of human consciousness.</p>
+      <p>BodhiArts Yoga was born from my belief that awakening and enlightenment are an art — the art of cultivating the mind and nourishing the soul.</p>
+      <p>Through BodhiArts Yoga, I hope to share the authentic teachings of Iyengar Yoga with the wider community, offering classes in both Mandarin and English and making this profound practice accessible across languages and cultures.</p>
+      <p>My vision is for yoga to become an integral part of everyday life — not merely as a means of improving physical health, but as a practice that cultivates awareness, wisdom, resilience and inner peace.</p>
+      <p>The journey towards self-discovery does not need to begin with anything extraordinary. It begins with awareness of where we are, who we are, and how we stand in this world.</p>
+      <p class="closing">Let’s start by standing on your feet.</p>
+      </div>
       <h2><span class="zh">什么是艾扬格瑜伽</span><span class="en">What is Iyengar yoga?</span></h2>
       <p><span class="zh">艾扬格瑜伽由印度瑜伽大师 B.K.S. 艾扬格（1918–2014）在浦那创立，是世界上练习最广的瑜伽体系之一。它的特点是<strong>精准的身体排列</strong>、<strong>辅具的使用</strong>、<strong>有顺序的课程编排</strong>和<strong>较长的体式停留</strong>。</span><span class="en">Iyengar yoga was developed by B.K.S. Iyengar (1918–2014) in Pune, India, and is one of the most widely practised yoga methods in the world. It is known for <strong>precise alignment</strong>, <strong>the use of props</strong>, <strong>carefully sequenced classes</strong> and <strong>holding poses for longer</strong>.</span></p>
       <p><span class="zh">因为有辅具帮助，不同年龄、不同身体条件的人都能练。辅具需要固定放在一个地方，所以老师的课都在固定的教室上。</span><span class="en">Because props adapt each pose, people of every age and body can practise. The props need a permanent home, which is why classes are held in set locations.</span></p>
@@ -578,14 +692,40 @@ a.post:hover{transform:translateY(-3px);box-shadow:0 14px 30px rgba(22,30,25,.1)
       <div class="side-note">
         <h3><span class="zh">学习与教学</span><span class="en">Training</span></h3>
         <ol class="timeline">
+          <li><b>2004</b><span class="zh">开始练习阿斯坦加瑜伽（Ashtanga Yoga）</span><span class="en">Began Ashtanga Yoga</span></li>
           <li><b>2006</b><span class="zh">从台湾移居新西兰</span><span class="en">Moved from Taiwan to New Zealand</span></li>
-          <li><b>2014</b><span class="zh">开始练习艾扬格瑜伽</span><span class="en">Began Iyengar yoga</span></li>
-          <li><b>2017</b><span class="zh">在 Four Winds Yoga 接受教师培训</span><span class="en">Teacher training at Four Winds Yoga</span></li>
-          <li><b><span class="zh">认证</span><span class="en">Certified</span></b><span class="zh">新西兰艾扬格瑜伽协会认证老师，Level 1</span><span class="en">Certified Iyengar Yoga Teacher, Level 1, Iyengar Yoga New Zealand</span></li>
+          <li><b>2014</b><span class="zh">在 Vanessa Greenwood 老师的引领下开始练习艾扬格瑜伽</span><span class="en">Began Iyengar Yoga with Vanessa Greenwood</span></li>
+          <li><b>2017</b><span class="zh">9 月起在 Four Winds Yoga 跟随 Suzi Carson 老师接受师资培训</span><span class="en">Teacher training with Suzi Carson at Four Winds Yoga, from September</span></li>
+          <li><b>2023</b><span class="zh">在基督城取得艾扬格瑜伽 Level 1 师资认证</span><span class="en">Level 1 Iyengar Yoga teaching certification, Christchurch</span></li>
           <li class="now"><b><span class="zh">现在</span><span class="en">Now</span></b><span class="zh">在 New Lynn 教团体课和私教课，持续受训</span><span class="en">Group and private classes in New Lynn, still training</span></li>
         </ol>
       </div>
     </aside>
+  </div></section>
+  <section class="sec lineage-sec"><div class="wrap">
+    <h2 class="lineage-title">Honouring Our Teachers and Lineage</h2>
+    <ol class="lineage">
+      <li><b>B.K.S. Iyengar</b><span>Founder of the Iyengar Yoga method</span></li>
+      <li><b>Peter Thomson</b><span>Senior Iyengar Yoga teacher · Australia</span></li>
+      <li><b>Suzi Carson</b><span>Level 3 · Four Winds Yoga</span></li>
+      <li><b>Vanessa Greenwood</b><span>Level 3 · IYOGA</span></li>
+      <li class="us"><b>BodhiArts Yoga</b><span>Continuing the tradition through practice and teaching</span></li>
+    </ol>
+    <p class="lineage-note">A simplified representation of selected teaching relationships.</p>
+
+    <div class="teacher-bios">
+      <article class="teacher-bio">
+        <h3>Peter Thomson</h3>
+        <p>Peter Thomson (PT) is a highly respected senior Iyengar Yoga teacher from Australia with over four decades of experience in yoga practice, teaching and teacher development. He began practising yoga in 1979 and studying directly with B.K.S. Iyengar and the Iyengar family in Pune, India, in 1981. Throughout his career, Peter has made significant contributions to the development of Iyengar Yoga and teacher education in Australia, New Zealand and internationally. His teaching emphasises the importance of order, method, structural integrity and perceptual intelligence within āsana. Through his thoughtful and investigative approach, Peter encourages practitioners to move beyond the physical execution of postures, cultivate deeper self-awareness and develop an independent understanding of yoga. His dedication to the Iyengar tradition continues to inspire and guide generations of yoga practitioners and teachers worldwide.</p>
+      </article>
+      <article class="teacher-bio">
+        <h3>Suzanne (Suzi) Carson</h3>
+        <p>Suzi Carson is a highly respected certified senior Iyengar Yoga teacher and the founder and director of Four Winds Yoga in Auckland, New Zealand.</p>
+        <p>She began practising Iyengar Yoga in 1988, teaching in 1991, and established her yoga school in 1996. Her yoga journey has been shaped by the teachings of B.K.S. Iyengar and her continuing study under senior Australian Iyengar Yoga teacher Peter Thomson, whom she first met at the Ramamani Iyengar Memorial Yoga Institute (RIMYI) in Pune, India, in 1995.</p>
+        <p>With over three decades of teaching experience, Suzi has made significant contributions to the development of Iyengar Yoga in Aotearoa New Zealand through her work as a teacher trainer, mentor, assessor and moderator. Her teaching emphasises a systematic approach to yoga, establishing strong foundations, cultivating awareness and developing a sustainable lifelong practice accessible to people of all ages and abilities.</p>
+        <p>Through her dedication to the Iyengar tradition, Suzi continues to nurture and inspire generations of yoga practitioners and teachers.</p>
+      </article>
+    </div>
   </div></section>
 </section>
 
