@@ -24,6 +24,6 @@ Preview locally with `node build/serve.js . 5178` from the site folder.
 
 ## Still to confirm with Ting Ting
 
-- Chinese versions of the lineage section (Peter Thomson and Suzi Carson bios are English only for now)
+- Chinese of the lineage section is translated by Hypha (Ting Ting to check)
 - More blog articles (the first one, "The Wonder of Water", is up)
 - Instagram: she has none yet. Once it exists, link it next to Facebook.
