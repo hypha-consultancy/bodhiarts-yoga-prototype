@@ -112,17 +112,18 @@ p{margin:0 0 16px;max-width:66ch}
 .menu-btn:focus-visible{outline:2px solid currentColor}
 
 /* hero */
-.hero{position:relative;margin:16px;border-radius:28px;overflow:hidden;min-height:calc(100svh - 62px);display:flex;flex-direction:column;justify-content:flex-end;color:#fff;isolation:isolate}
+.hero{position:relative;margin:16px;border-radius:28px;overflow:hidden;min-height:max(calc(100svh - 62px),66vw);display:flex;flex-direction:column;justify-content:flex-start;color:#fff;isolation:isolate}
 .hero>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2;transform:scale(1.04);animation:settle 2.4s var(--ease) forwards}
 @keyframes settle{to{transform:scale(1)}}
 @media (prefers-reduced-motion:reduce){.hero>img{animation:none;transform:none}}
-.hero::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(22,30,25,.45) 0%,rgba(22,30,25,.12) 34%,rgba(22,30,25,.32) 60%,rgba(22,30,25,.78) 100%)}
-.hero-copy{text-align:center;padding:150px 24px 88px;margin:auto auto 0;max-width:980px}
+.hero::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(22,30,25,.72) 0%,rgba(22,30,25,.5) 30%,rgba(22,30,25,.12) 55%,rgba(22,30,25,0) 75%,rgba(22,30,25,.2) 100%)}
+.hero-copy{text-align:center;padding:76px 24px 40px;margin:0 auto auto;max-width:980px}
 .hero-copy h1,.banner h1{color:#fff;font-weight:800;text-shadow:0 2px 18px rgba(0,0,0,.25)}
 :root[lang="zh-Hant"] .hero-copy h1,:root[lang="zh-Hant"] .banner h1{font-weight:400;-webkit-text-stroke:.6px #fff}
 .hero-copy h1{font-size:clamp(28px,3.4vw,48px);line-height:1.35}
 .hero-copy .by{margin:14px auto 0;font-size:17px;font-weight:600;letter-spacing:.06em;color:#fff;opacity:.92;text-shadow:0 1px 10px rgba(0,0,0,.3)}
 .hero-copy .sub{font-size:19px;font-weight:600;letter-spacing:.05em;line-height:1.7;margin:26px auto 34px;max-width:none;text-shadow:0 1px 10px rgba(0,0,0,.3)}
+.hero-copy .sub{margin:16px auto 22px}
 .hero-acts{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
 .photo-note{position:absolute;right:20px;top:110px;font-size:12px;letter-spacing:.04em;background:rgba(22,30,25,.5);padding:4px 10px;border-radius:999px;color:#eef2ee}
 
@@ -433,11 +434,13 @@ a.post:hover{transform:translateY(-3px);box-shadow:0 14px 30px rgba(22,30,25,.1)
   .top.open .nav a{padding:14px 4px;font-size:19px;border-radius:0;border-bottom:1px solid var(--line-soft);background:none}
   .top.open .lang button[aria-pressed="true"]{background:var(--ink);color:#fff}
   .hero{margin:8px;border-radius:20px;min-height:calc(100svh - 70px)}
-  .hero-copy{padding:140px 16px 48px}
+  .hero-copy{padding:84px 16px 32px}
   .hero-copy h1{font-size:25px}
   .hero-copy .by{font-size:15px}
   .hero-copy .sub{font-size:16px;margin:16px auto 24px}
-  .hero-acts .btn{width:100%}
+  .hero-acts{flex-wrap:nowrap;gap:8px}
+  .hero-acts .btn{padding-left:16px;padding-right:16px;font-size:14px}
+  .hero>img{object-position:38% 100%!important}
   .photo-note{top:auto;bottom:12px;right:12px}
   .sec{padding:76px 0}
   .split,.split.rev{grid-template-columns:1fr;gap:36px}
@@ -492,7 +495,7 @@ a.post:hover{transform:translateY(-3px);box-shadow:0 14px 30px rgba(22,30,25,.1)
 <!-- ============ HOME ============ -->
 <section class="page" data-page="/" data-title-zh="菩提艺术瑜珈 BodhiArts · 奥克兰中文艾扬格瑜伽" data-title-en="BodhiArts Yoga · Iyengar yoga in Mandarin and English, Auckland">
   <div class="hero">
-    <img src="assets/hero.jpg" alt="" fetchpriority="high" style="object-position:50% 70%">
+    <img src="assets/hero.jpg" alt="Ting Ting in a backbend over a yoga wheel in the studio" fetchpriority="high" style="object-position:50% 100%">
     <div class="hero-copy">
       <h1><span class="zh">“瑜伽是透过对身体的理解，<br>进而达到自我觉知与实现。”</span><span class="en">“Yoga is self-realization through<br>understanding of the body.”</span></h1>
       <p class="by">— B.K.S. Iyengar</p>
