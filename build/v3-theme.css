@@ -175,3 +175,7 @@ section[style*="var(--card)"]{background:var(--bg-2)!important}
   .hero .btn-ghost{border-color:var(--ink);color:var(--ink)}
 }
 @media (max-width:900px){.hero-copy h1 br{display:none}}
+/* full-width documentary photo */
+.wide-photo{margin:0;height:min(80vh,780px);overflow:hidden}
+.wide-photo img{width:100%;height:100%;object-fit:cover;object-position:30% 42%;filter:saturate(.85) sepia(.05)}
+@media (max-width:900px){.wide-photo{height:56vw;min-height:240px}}
