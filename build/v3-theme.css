@@ -252,3 +252,22 @@ a.post.post-row:hover{transform:none;box-shadow:none}
 }
 .m-br{display:none}
 @media (max-width:900px){.m-br{display:inline}}
+
+/* teacher v2: dark split */
+.teacher-sec{background:var(--ink);color:#EDE6DA}
+.teacher-sec .split{grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:88px}
+.teacher-sec .media{order:0}
+.teacher-sec .media.port{aspect-ratio:4/5}
+.teacher-sec .kicker{color:#C9A88F;border-top:1px solid rgba(237,230,218,.18);padding-top:22px;margin-bottom:22px}
+.teacher-sec h2{color:#F3EEE5;font-family:"Cormorant Garamond",serif;font-weight:400;font-size:clamp(40px,4.6vw,60px);margin:0 0 20px}
+.teacher-sec .lede{color:rgba(237,230,218,.86);margin-top:0!important}
+.teacher-sec .facts{gap:0;margin:28px 0 30px}
+.teacher-sec .facts li{color:rgba(237,230,218,.8);font-size:15.5px;padding:13px 0;border-bottom:1px solid rgba(237,230,218,.14)}
+.teacher-sec .facts li:first-child{border-top:1px solid rgba(237,230,218,.14)}
+.teacher-sec .facts svg{display:none}
+.teacher-sec .cert{width:130px;margin:0 0 30px -10px;filter:invert(1);mix-blend-mode:screen;opacity:.75}
+.btn-solid{display:inline-block;background:var(--accent);color:#F7F1E8;padding:14px 30px;font-size:14px;letter-spacing:.06em;text-decoration:none;transition:background .3s}
+.btn-solid:hover{background:#8C4726}
+@media (max-width:900px){
+  .teacher-sec .split{grid-template-columns:1fr;gap:36px}
+}
