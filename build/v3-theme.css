@@ -298,3 +298,8 @@ a.post.post-row:hover{transform:none;box-shadow:none}
 
 .poses .sq{margin-bottom:0}
 @media (max-width:900px){.poses{gap:16px}}
+
+.poses .sq{margin-bottom:20px}
+.poses b,.poses .pz-prop{padding:0}
+.poses .pz-prop{font-size:15px;line-height:1.6;color:var(--ink-2)}
+@media (max-width:900px){.poses{gap:36px}}
