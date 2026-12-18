@@ -770,6 +770,24 @@ a.post.post-row:hover{transform:none;box-shadow:none}
 .poses .pz-prop{font-size:15px;line-height:1.6;color:var(--ink-2)}
 @media (max-width:900px){.poses{gap:36px}}
 
+/* round photo: front-facing portrait */
+.cls-thumb img{object-position:50% 0;transform:scale(2.35);transform-origin:73% 17%}
+/* About header: text left, whole photo right */
+.banner.duo{background:var(--ink);border-bottom:0}
+.banner.duo .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,min(40vw,520px));gap:64px;align-items:end;padding-top:0;padding-bottom:0}
+.banner.duo img{order:2;display:block;width:100%;aspect-ratio:1/1.08;object-fit:cover;object-position:50% 22%;filter:saturate(.82) sepia(.06)}
+.duo-t{padding:64px 0}
+.banner.duo h1,:root[lang="zh-Hant"] .banner.duo h1{color:#fff}
+.banner.duo .lede{color:rgba(255,255,255,.85)}
+@media (max-width:900px){
+  .banner.duo .wrap{display:block;padding-left:0;padding-right:0}
+  .duo-t{padding:32px 20px 40px}
+}
+
+.banner.photo{min-height:max(min(68vh,620px),36vw)}
+@media (max-width:900px){.banner.photo{min-height:440px}}
+.banner.duo h1,:root[lang="zh-Hant"] .banner.duo h1{font-size:clamp(38px,4.2vw,58px)}
+
 </style>
 </head>
 <body>
@@ -853,7 +871,7 @@ a.post.post-row:hover{transform:none;box-shadow:none}
 
   <section class="sec" style="background:var(--card)" aria-labelledby="h-cls">
     <div class="wrap">
-      <div class="menu-head rv"><figure class="cls-thumb"><img src="assets/tingting-class.jpg" alt="Ting Ting smiling in the studio" loading="lazy"></figure>
+      <div class="menu-head rv"><figure class="cls-thumb"><img src="assets/portrait.jpg" alt="Ting Ting facing the camera" loading="lazy"></figure>
         <h2 id="h-cls"><span class="zh">团体课</span><span class="tc">團體課</span><span class="en">Group class</span></h2>
         <p class="small"><span class="zh">小班，适合初学者。上完课再付款。</span><span class="tc">小班，適合初學者。上完課再付款。</span><span class="en">Small classes, suitable for beginners. Pay after class.</span></p>
       </div>
@@ -888,7 +906,7 @@ a.post.post-row:hover{transform:none;box-shadow:none}
 
 <!-- ============ IYENGAR ============ -->
 <section class="page" data-page="/iyengar" data-title-zh="艾扬格瑜伽 · 菩提艺术瑜珈 BodhiArts" data-title-tc="艾揚格瑜珈 · 菩提藝術瑜珈 BodhiArts" data-title-en="Iyengar yoga · BodhiArts Yoga">
-  <div class="banner photo"><img src="assets/props.jpg" alt="Ting Ting practising with the trestle and a block" style="object-position:50% 40%"><div class="wrap">
+  <div class="banner photo"><img src="assets/props.jpg" alt="Ting Ting practising with the trestle and a block" style="object-position:22% 12%"><div class="wrap">
     <h1><span class="zh">艾扬格瑜伽</span><span class="tc">艾揚格瑜珈</span><span class="en">Iyengar yoga</span></h1>
     <p class="lede"><span class="zh">精准、辅具、编排、停留，适合每一种身体。</span><span class="tc">精準、輔具、編排、停留，適合每一種身體。</span><span class="en">Precision, props, sequence and timing, for every body.</span></p>
   </div></div>
@@ -917,10 +935,10 @@ a.post.post-row:hover{transform:none;box-shadow:none}
 
 <!-- ============ ABOUT ============ -->
 <section class="page" data-page="/about" data-title-zh="关于老师 · 菩提艺术瑜珈 BodhiArts" data-title-tc="關於老師 · 菩提藝術瑜珈 BodhiArts" data-title-en="About Ting Ting · BodhiArts Yoga">
-  <div class="banner photo"><img src="assets/tingting-portrait.jpg" alt="Ting Ting in the studio" style="object-position:60% 12%"><div class="wrap">
+  <div class="banner duo"><div class="wrap"><img src="assets/chair-twist.jpg" alt="Ting Ting smiling, leaning on a chair in the studio"><div class="duo-t">
     <h1><span class="zh">关于 Ting&nbsp;Ting 老师</span><span class="tc">關於 Ting&nbsp;Ting 老師</span><span class="en">About Ting Ting</span></h1>
     <p class="lede"><span class="zh">认证艾扬格瑜伽老师 · 中英双语教学</span><span class="tc">認證艾揚格瑜珈老師 · 中英雙語教學</span><span class="en">Certified Iyengar Yoga Teacher · Mandarin and English</span></p>
-  </div></div>
+  </div></div></div>
   <section class="sec"><div class="wrap about-grid">
     <div class="prose">
       <div class="tc lang-block">
@@ -1095,7 +1113,7 @@ a.post.post-row:hover{transform:none;box-shadow:none}
 
 <!-- ============ CLASSES ============ -->
 <section class="page" data-page="/classes" data-title-zh="课程与地点 · 菩提艺术瑜珈 BodhiArts" data-title-tc="課程與地點 · 菩提藝術瑜珈 BodhiArts" data-title-en="Classes and location · BodhiArts Yoga">
-  <div class="banner photo"><img src="assets/class-warrior.jpg" alt="A class holding warrior pose by the windows" style="object-position:30% 40%"><div class="wrap">
+  <div class="banner photo"><img src="assets/class-warrior.jpg" alt="A class holding warrior pose by the windows" style="object-position:30% 12%"><div class="wrap">
     <h1><span class="zh">课程、时间与地点</span><span class="tc">課程、時間與地點</span><span class="en">Classes, times &amp; location</span></h1>
     <p class="lede"><span class="zh">小班团体课和私教课，都适合初学者，辅具全部提供。</span><span class="tc">小班團體課和私教課，都適合初學者，輔具全部提供。</span><span class="en">Small group and private classes, all suitable for beginners, all props provided.</span></p>
   </div></div>
@@ -1174,7 +1192,7 @@ a.post.post-row:hover{transform:none;box-shadow:none}
 
 <!-- ============ BLOG ============ -->
 <section class="page" data-page="/blog" data-title-zh="文章 · 菩提艺术瑜珈 BodhiArts" data-title-tc="文章 · 菩提藝術瑜珈 BodhiArts" data-title-en="Blog · BodhiArts Yoga">
-  <div class="banner photo"><img src="assets/forward-props.jpg" alt="Ting Ting in a seated forward bend with a strap and block" style="object-position:50% 35%"><div class="wrap">
+  <div class="banner photo"><img src="assets/forward-props.jpg" alt="Ting Ting in a seated forward bend with a strap and block" style="object-position:50% 8%"><div class="wrap">
     <h1><span class="zh">文章</span><span class="tc">文章</span><span class="en">Blog</span></h1>
     <blockquote class="lede quote"><p>“It is your practice that brings the secrets to you…”</p><footer>— Geeta Iyengar</footer></blockquote>
   </div></div>
