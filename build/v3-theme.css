@@ -300,3 +300,16 @@ a.post.post-row:hover{transform:none;box-shadow:none}
 
 .banner.photo{min-height:max(min(68vh,620px),36vw)}
 @media (max-width:900px){.banner.photo{min-height:440px}}
+
+/* About header: text left, whole photo right */
+.banner.duo{background:var(--ink);border-bottom:0;padding-top:71px}
+.banner.duo .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,min(40vw,520px));gap:64px;align-items:end;padding-top:0;padding-bottom:0}
+.banner.duo img{order:2;display:block;width:100%;height:auto;aspect-ratio:1960/2120;object-fit:cover;filter:saturate(.85) sepia(.04)}
+.duo-t{padding:64px 0}
+.banner.duo h1,:root[lang="zh-Hant"] .banner.duo h1{color:#fff;font-size:clamp(38px,4.2vw,58px)}
+.banner.duo .lede{color:rgba(255,255,255,.85)}
+@media (max-width:900px){
+  .banner.duo{padding-top:58px}
+  .banner.duo .wrap{display:block;padding-left:0;padding-right:0}
+  .duo-t{padding:32px 20px 40px}
+}
