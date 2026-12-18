@@ -701,7 +701,7 @@ a.post.post-row:hover{transform:none;box-shadow:none}
 .cls-thumb img{transform:scale(2.1);transform-origin:51% 26%}
 /* poses v2: square 3-up grid */
 .poses-head{max-width:none;text-align:center;margin:0 auto 56px}
-.poses-head .kicker{display:block;text-align:center}
+.poses-head .kicker{display:block;text-align:center;max-width:none}
 .poses-head h2{font-size:clamp(28px,3.4vw,44px);line-height:1.2}
 .poses{grid-template-columns:repeat(3,1fr);gap:20px}
 .poses::before{display:none}
@@ -761,6 +761,9 @@ a.post.post-row:hover{transform:none;box-shadow:none}
 
 .banner.photo .quote p{color:#fff}
 .banner.photo .quote footer{color:rgba(255,255,255,.8)}
+
+.poses .sq{margin-bottom:0}
+@media (max-width:900px){.poses{gap:16px}}
 
 </style>
 </head>
@@ -833,9 +836,9 @@ a.post.post-row:hover{transform:none;box-shadow:none}
         <h2 id="h-poses"><span class="zh">借助辅具，<br class="m-br">每个体式都能做到位</span><span class="tc">藉助輔具，<br class="m-br">每個體式都能做到位</span><span class="en">With props, every pose is within reach</span></h2>
       </div>
       <ol class="poses">
-        <li class="rv"><figure class="sq"><img src="assets/pose-halfmoon.jpg" alt="Ting Ting in half moon pose at the trestle" loading="lazy"></figure><b><span class="zh">半月式</span><span class="tc">半月式</span><span class="en">Half moon</span></b><span class="pz-prop"><span class="zh">借助木马和瑜伽砖</span><span class="tc">藉助木馬和瑜珈磚</span><span class="en">with trestle and block</span></span></li>
-        <li class="rv"><figure class="sq"><img src="assets/pose-bench.jpg" alt="Ting Ting in a backbend over the bench" loading="lazy"></figure><b><span class="zh">后弯</span><span class="tc">後彎</span><span class="en">Backbend</span></b><span class="pz-prop"><span class="zh">借助后弯凳</span><span class="tc">藉助後彎凳</span><span class="en">over the bench</span></span></li>
-        <li class="rv"><figure class="sq"><img src="assets/pose-chest.jpg" alt="Ting Ting opening the chest over a block" loading="lazy"></figure><b><span class="zh">打开胸腔</span><span class="tc">開啟胸腔</span><span class="en">Chest opening</span></b><span class="pz-prop"><span class="zh">借助瑜伽砖</span><span class="tc">藉助瑜珈磚</span><span class="en">over a block</span></span></li>
+        <li class="rv"><figure class="sq"><img src="assets/pose-halfmoon.jpg" alt="Ting Ting practising at the trestle with a block" loading="lazy"></figure></li>
+        <li class="rv"><figure class="sq"><img src="assets/pose-bench.jpg" alt="Ting Ting practising over a wooden bench with a block" loading="lazy"></figure></li>
+        <li class="rv"><figure class="sq"><img src="assets/pose-chest.jpg" alt="Ting Ting lying back over a block" loading="lazy"></figure></li>
       </ol>
     </div>
   </section>
