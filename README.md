@@ -1,6 +1,6 @@
 # BodhiArts 菩提藝術瑜珈 - website prototype
 
-Prototype v2: 2026-11-18, updated after the kick-off meeting. First version: 2026-11-02.
+Prototype v3: 2026-12-19, new look (cream, serif, terracotta) and logo options in `design/logo-options.html`. v2 is kept as `v2.html`. First version: 2026-11-02.
 
 A static prototype of the BodhiArts website, made by Hypha. It is not the live site yet. The planned domain is bodhiartsyoga.com, which has not been bought yet.
 
