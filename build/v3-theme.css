@@ -292,3 +292,6 @@ a.post.post-row:hover{transform:none;box-shadow:none}
   .banner.photo{min-height:440px}
   .banner.photo .wrap{padding-top:160px;padding-bottom:40px}
 }
+
+.banner.photo .quote p{color:#fff}
+.banner.photo .quote footer{color:rgba(255,255,255,.8)}
