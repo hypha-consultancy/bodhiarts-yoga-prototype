@@ -671,6 +671,33 @@ a.post.post-row:hover{transform:none;box-shadow:none}
 .tb-head{margin:72px 0 28px;padding-top:40px;border-top:1px solid var(--line)}
 .tb-head h2{margin:0;font-weight:400}
 .tb-sub{margin:10px 0 0;color:var(--ink-3)}
+/* Home: small photos with line graphics */
+.poses-sec{position:relative;overflow:hidden}
+.poses-leaf{position:absolute;right:-60px;top:20px;width:340px;height:510px;color:var(--accent);opacity:.12;pointer-events:none}
+.poses-head{max-width:560px;margin-bottom:48px}
+.kicker{font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--accent);margin:0 0 12px}
+.poses-head h2{margin:0;font-weight:400}
+.poses{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(4,1fr);gap:28px;position:relative}
+.poses::before{content:"";position:absolute;left:0;right:0;top:42%;border-top:1px solid var(--line);z-index:0}
+.poses li{position:relative;z-index:1;display:flex;flex-direction:column}
+.poses li:nth-child(even){margin-top:72px}
+.arch{margin:0 0 16px;aspect-ratio:3/4;border-radius:999px 999px 2px 2px;overflow:hidden;background:var(--bg-2);outline:1px solid var(--line);outline-offset:8px}
+.arch img{width:100%;height:100%;object-fit:cover;display:block;filter:saturate(.82) sepia(.06) contrast(1.03)}
+.pz-num{font-family:"Cormorant Garamond",serif;font-size:15px;color:var(--accent);letter-spacing:.08em;margin-top:6px}
+.poses b{font-family:"Cormorant Garamond","Noto Serif TC","Noto Serif SC",serif;font-weight:500;font-size:22px;margin-top:2px}
+.pz-prop{font-size:13.5px;color:var(--ink-3)}
+.menu-head{position:relative;padding-right:180px}
+.cls-thumb{position:absolute;right:0;top:-8px;margin:0;width:150px;aspect-ratio:1;border-radius:50%;overflow:hidden;outline:1px solid var(--accent);outline-offset:6px}
+.cls-thumb img{width:100%;height:100%;object-fit:cover;object-position:45% 35%;filter:saturate(.82) sepia(.06)}
+@media (max-width:900px){
+  .poses{grid-template-columns:repeat(2,1fr);gap:22px 18px}
+  .poses li:nth-child(even){margin-top:48px}
+  .poses::before{display:none}
+  .poses-leaf{width:220px;height:330px;right:-70px;top:0}
+  .menu-head{padding-right:110px}
+  .cls-thumb{width:92px;top:0}
+}
+.cls-thumb img{object-position:50% 50%;transform:scale(1.6);transform-origin:57% 6%}
 </style>
 </head>
 <body>
@@ -734,12 +761,29 @@ a.post.post-row:hover{transform:none;box-shadow:none}
     </div>
   </section>
 
+
+  <section class="sec poses-sec" aria-labelledby="h-poses">
+    <svg class="poses-leaf" viewBox="0 0 100 150" fill="none" stroke="currentColor" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M50 112 C40 116 30 115 22 108 C11 99 7 86 9 73 C12 56 26 45 38 34 C45 27 49 17 50 5 C51 17 55 27 62 34 C74 45 88 56 91 73 C93 86 89 99 78 108 C70 115 60 116 50 112 Z"/><path d="M50 18 L50 140 M38 140 L62 140"/><path d="M50 52 C42 56 34 62 28 70 M50 52 C58 56 66 62 72 70 M50 76 C42 80 33 86 26 94 M50 76 C58 80 67 86 74 94"/></svg>
+    <div class="wrap">
+      <div class="poses-head rv">
+        <p class="kicker"><span class="zh">在练习室里</span><span class="en">In the studio</span></p>
+        <h2 id="h-poses"><span class="zh">借助辅具，<br>每个体式都能做到位</span><span class="en">With props,<br>every pose is within reach</span></h2>
+      </div>
+      <ol class="poses">
+        <li class="rv"><figure class="arch"><img src="assets/halfmoon.jpg" alt="Ting Ting in half moon pose at the trestle" loading="lazy" style="object-position:50% 60%"></figure><span class="pz-num">01</span><b><span class="zh">半月式</span><span class="en">Half moon</span></b><span class="pz-prop"><span class="zh">借助木马和瑜伽砖</span><span class="en">with trestle and block</span></span></li>
+        <li class="rv"><figure class="arch"><img src="assets/trestle.jpg" alt="Ting Ting stretching one leg on the trestle" loading="lazy" style="object-position:50% 50%"></figure><span class="pz-num">02</span><b><span class="zh">抬腿伸展</span><span class="en">Leg stretch</span></b><span class="pz-prop"><span class="zh">借助木马</span><span class="en">at the trestle</span></span></li>
+        <li class="rv"><figure class="arch"><img src="assets/bench.jpg" alt="Ting Ting in a backbend over the bench" loading="lazy" style="object-position:55% 55%"></figure><span class="pz-num">03</span><b><span class="zh">后弯</span><span class="en">Backbend</span></b><span class="pz-prop"><span class="zh">借助后弯凳</span><span class="en">over the bench</span></span></li>
+        <li class="rv"><figure class="arch"><img src="assets/backbend.jpg" alt="Ting Ting opening the chest over a block" loading="lazy" style="object-position:40% 60%"></figure><span class="pz-num">04</span><b><span class="zh">打开胸腔</span><span class="en">Chest opening</span></b><span class="pz-prop"><span class="zh">借助瑜伽砖</span><span class="en">over a block</span></span></li>
+      </ol>
+    </div>
+  </section>
+
   <figure class="wide-photo"><img src="assets/class-warrior.jpg" alt="A class holding warrior pose by the windows" loading="lazy"></figure>
 
 
   <section class="sec" style="background:var(--card)" aria-labelledby="h-cls">
     <div class="wrap">
-      <div class="menu-head rv">
+      <div class="menu-head rv"><figure class="cls-thumb"><img src="assets/box.jpg" alt="Ting Ting smiling beside a wooden box in the studio" loading="lazy"></figure>
         <h2 id="h-cls"><span class="zh">团体课</span><span class="en">Group class</span></h2>
         <p class="small"><span class="zh">小班，适合初学者。上完课再付款。</span><span class="en">Small classes, suitable for beginners. Pay after class.</span></p>
       </div>
