@@ -645,6 +645,22 @@ section[style*="var(--card)"]{background:var(--bg-2)!important}
 .wide-photo{margin:0;height:min(80vh,780px);overflow:hidden}
 .wide-photo img{width:100%;height:100%;object-fit:cover;object-position:30% 42%;filter:saturate(.85) sepia(.05)}
 @media (max-width:900px){.wide-photo{height:56vw;min-height:240px}}
+/* v3 pages: blog list, article header, booking choices */
+.posts:has(.post-row){display:block;border-top:1px solid var(--line)}
+a.post.post-row{display:grid;grid-template-columns:1fr auto;align-items:end;gap:24px;background:none;border:0;border-bottom:1px solid var(--line);padding:34px 0;transform:none;box-shadow:none}
+a.post.post-row:hover{transform:none;box-shadow:none}
+.post-row .body{padding:0;gap:10px}
+.post-row .meta{text-transform:uppercase;letter-spacing:.12em;font-size:12px;font-weight:500}
+.post-row h3{font-size:clamp(28px,3vw,40px);font-weight:400;line-height:1.2;transition:color .25s}
+.post-row:hover h3{color:var(--accent)}
+.post-row .lang-tag{margin-top:6px}
+.post-row .read{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--ink);white-space:nowrap;padding-bottom:4px}
+.doc-title{color:var(--ink);font-weight:400}
+.post-body .doc-sub{color:var(--ink-3);font-size:20px}
+.doc-by{font-size:13px;letter-spacing:.04em}
+.choice label{background:transparent}
+.choice label:has(input:checked){background:rgba(164,86,47,.06)}
+@media (max-width:620px){a.post.post-row{grid-template-columns:1fr;gap:14px;padding:26px 0}}
 </style>
 </head>
 <body>
@@ -990,7 +1006,7 @@ section[style*="var(--card)"]{background:var(--bg-2)!important}
           </tbody>
         </table>
         <p class="addr"><b>New Lynn Community Centre</b><br>Meeting Room 1 (First floor)<br>45 Totara Avenue, New Lynn, Auckland 0600</p>
-        <div class="venue"><figure><img src="assets/venue-front.jpg" alt="New Lynn Community Centre entrance" width="1707" height="1280" loading="lazy"><figcaption><span class="zh">社区中心入口</span><span class="tc">社區中心入口</span><span class="en">Community Centre entrance</span></figcaption></figure><figure><img src="assets/room-1.jpg" alt="Meeting Room 1" width="1707" height="1280" loading="lazy"><figcaption><span class="zh">教室 · Meeting Room 1</span><span class="tc">教室 · Meeting Room 1</span><span class="en">Meeting Room 1</span></figcaption></figure><figure><img src="assets/venue-street.jpg" alt="New Lynn Community Centre from the street" width="1707" height="1280" loading="lazy"><figcaption><span class="zh">社区中心外观</span><span class="tc">社區中心外觀</span><span class="en">Community Centre</span></figcaption></figure><figure><img src="assets/room-2.jpg" alt="Meeting Room 1" width="1280" height="960" loading="lazy"><figcaption><span class="zh">教室 · Meeting Room 1</span><span class="tc">教室 · Meeting Room 1</span><span class="en">Meeting Room 1</span></figcaption></figure></div>
+        <div class="venue"><figure><img src="assets/venue-front.jpg" alt="New Lynn Community Centre entrance" width="1707" height="1280" loading="lazy"><figcaption><span class="zh">社区中心入口</span><span class="tc">社區中心入口</span><span class="en">Community Centre entrance</span></figcaption></figure><figure><img src="assets/room-1.jpg" alt="Meeting Room 1" width="1707" height="1280" loading="lazy"><figcaption><span class="zh">教室 · Meeting Room 1</span><span class="tc">教室 · Meeting Room 1</span><span class="en">Meeting Room 1</span></figcaption></figure></div>
       </div>
       <div class="map"><iframe title="New Lynn Community Centre map" src="https://www.google.com/maps?q=New+Lynn+Community+Centre,+45+Totara+Avenue,+New+Lynn,+Auckland&amp;z=15&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe></div>
     </div>
@@ -1025,7 +1041,7 @@ section[style*="var(--card)"]{background:var(--bg-2)!important}
   </div></div>
   <section class="sec" style="padding-top:56px"><div class="wrap">
     <div class="posts">
-      <a class="post" href="#/blog/water"><div class="ph" style="background:#fff"><img src="assets/water-pie.jpg" alt="" loading="lazy" style="object-fit:contain;padding:14px"></div><div class="body"><span class="meta"><span class="zh">解剖学与生理学（A&amp;P）第三学期 · 艾扬格瑜伽师资培训</span><span class="tc">解剖學與生理學（A&amp;P）第三學期 · 艾揚格瑜珈師資培訓</span><span class="en">A&amp;P Term 3 · Iyengar Teacher Training</span></span><h3><span class="zh">水的奥妙</span><span class="tc">水的奧妙</span><span class="en">The Wonder of Water</span></h3><p><span class="zh">从解剖学与生理学的角度探讨</span><span class="tc">從解剖學與生理學的角度探討</span><span class="en">In the anatomy term</span></p><span class="lang-tag"><span class="zh">中文 · English</span><span class="tc">中文 · English</span><span class="en">English · 中文</span></span></div></a>
+      <a class="post post-row" href="#/blog/water"><div class="body"><span class="meta"><span class="zh">解剖学与生理学（A&amp;P）第三学期 · 艾扬格瑜伽师资培训</span><span class="tc">解剖學與生理學（A&amp;P）第三學期 · 艾揚格瑜珈師資培訓</span><span class="en">A&amp;P Term 3 · Iyengar Teacher Training</span></span><h3><span class="zh">水的奥妙</span><span class="tc">水的奧妙</span><span class="en">The Wonder of Water</span></h3><p><span class="zh">从解剖学与生理学的角度探讨</span><span class="tc">從解剖學與生理學的角度探討</span><span class="en">In the anatomy term</span></p><span class="lang-tag"><span class="zh">中文 · English</span><span class="tc">中文 · English</span><span class="en">English · 中文</span></span></div><span class="read"><span class="zh">阅读全文</span><span class="tc">閱讀全文</span><span class="en">Read</span> <span aria-hidden="true">→</span></span></a>
     </div>
   </div></section>
 </section>
