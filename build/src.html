@@ -767,19 +767,6 @@ a.post.post-row:hover{transform:none;box-shadow:none}
 .banner.photo{min-height:max(min(68vh,620px),36vw)}
 @media (max-width:900px){.banner.photo{min-height:440px}}
 
-/* About header: text left, whole photo right */
-.banner.duo{background:var(--ink);border-bottom:0;padding-top:71px}
-.banner.duo .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,min(40vw,520px));gap:64px;align-items:end;padding-top:0;padding-bottom:0}
-.banner.duo img{order:2;display:block;width:100%;height:auto;aspect-ratio:1960/2120;object-fit:cover;filter:saturate(.85) sepia(.04)}
-.duo-t{padding:64px 0}
-.banner.duo h1,:root[lang="zh-Hant"] .banner.duo h1{color:#fff;font-size:clamp(38px,4.2vw,58px)}
-.banner.duo .lede{color:rgba(255,255,255,.85)}
-@media (max-width:900px){
-  .banner.duo{padding-top:58px}
-  .banner.duo .wrap{display:block;padding-left:0;padding-right:0}
-  .duo-t{padding:32px 20px 40px}
-}
-
 </style>
 </head>
 <body>
@@ -927,10 +914,10 @@ a.post.post-row:hover{transform:none;box-shadow:none}
 
 <!-- ============ ABOUT ============ -->
 <section class="page" data-page="/about" data-title-zh="关于老师 · 菩提艺术瑜珈 BodhiArts" data-title-en="About Ting Ting · BodhiArts Yoga">
-  <div class="banner duo"><div class="wrap"><img src="assets/about-header.jpg" alt="Ting Ting teaching in the studio"><div class="duo-t">
+  <div class="banner"><div class="wrap">
     <h1><span class="zh">关于 Ting&nbsp;Ting 老师</span><span class="en">About Ting Ting</span></h1>
     <p class="lede"><span class="zh">认证艾扬格瑜伽老师 · 中英双语教学</span><span class="en">Certified Iyengar Yoga Teacher · Mandarin and English</span></p>
-  </div></div></div>
+  </div></div>
   <section class="sec"><div class="wrap about-grid">
     <div class="prose">
       <div class="tc lang-block">
