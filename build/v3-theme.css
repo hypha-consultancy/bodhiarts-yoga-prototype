@@ -74,7 +74,7 @@ h3{font-size:24px}
 .st-mark{color:var(--accent);margin:0 auto 30px}
 .statement p.big,:root[lang="zh-Hant"] .statement p.big{font-family:var(--disp);font-weight:500;font-size:clamp(26px,2.6vw,36px);line-height:1.5}
 :root[lang^="zh"] .statement p.big{font-size:clamp(22px,2.2vw,30px);line-height:1.9}
-.statement .sig{font-weight:400;font-size:12.5px;letter-spacing:.2em;text-transform:uppercase}
+.statement .sig{max-width:none;font-weight:400;font-size:12.5px;letter-spacing:.2em;text-transform:uppercase}
 
 /* text-only sections */
 .text-split{align-items:start}
