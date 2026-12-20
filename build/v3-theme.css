@@ -358,3 +358,8 @@ a.post.post-row:hover{transform:none;box-shadow:none}
 /* Lighter photo header: shade only behind the title */
 .banner.photo.light::after{background:radial-gradient(ellipse 62% 95% at 12% 100%,rgba(52,40,31,.74) 0%,rgba(52,40,31,.5) 45%,rgba(52,40,31,0) 100%)}
 @media (max-width:900px){.banner.photo.light::after{background:linear-gradient(180deg,rgba(52,40,31,0) 25%,rgba(52,40,31,.62) 68%,rgba(52,40,31,.7) 100%)}}
+
+@media (min-width:901px){
+  .hero::after{background:radial-gradient(ellipse 46% 62% at 60% 30%,rgba(52,40,31,.62) 0%,rgba(52,40,31,.5) 50%,rgba(52,40,31,0) 100%)}
+  .banner.photo.right.light::after{background:radial-gradient(ellipse 58% 95% at 78% 100%,rgba(52,40,31,.7) 0%,rgba(52,40,31,.48) 45%,rgba(52,40,31,0) 100%)}
+}
