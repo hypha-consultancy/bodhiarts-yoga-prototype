@@ -803,6 +803,24 @@ a.post.post-row:hover{transform:none;box-shadow:none}
   .poses li{flex:0 0 74%;scroll-snap-align:start}
 }
 
+/* Camera photo set */
+.hero>img{object-position:50% 0%!important}
+.banner.photo.right>img{object-position:50% 22%}
+@media (min-width:901px){.banner.photo.right .wrap>*{margin-left:62%}}
+@media (max-width:900px){
+  .hero>img{aspect-ratio:3/2;object-position:40% 0%!important}
+  .banner.photo.right>img{object-position:46% 30%}
+}
+
+@media (min-width:901px){
+  .hero>img{top:71px;height:calc(100% - 71px);transform-origin:50% 0}
+  .hero::after{background:linear-gradient(90deg,rgba(42,37,33,0) 22%,rgba(42,37,33,.5) 42%,rgba(42,37,33,.5) 78%,rgba(42,37,33,.3) 100%)}
+  .hero-copy{text-align:left;margin:0 0 auto 40%;padding:150px 32px 40px 0;max-width:none}
+  .hero-copy h1,:root[lang="zh-Hant"] .hero-copy h1{font-size:clamp(30px,3.3vw,54px)}
+  .hero-copy .by,.hero-copy .sub{margin-left:0;margin-right:0}
+  .hero-acts{justify-content:flex-start}
+}
+
 </style>
 </head>
 <body>
@@ -835,7 +853,7 @@ a.post.post-row:hover{transform:none;box-shadow:none}
 <!-- ============ HOME ============ -->
 <section class="page" data-page="/" data-title-zh="菩提艺术瑜珈 BodhiArts · 奥克兰中文艾扬格瑜伽" data-title-en="BodhiArts Yoga · Iyengar yoga in Mandarin and English, Auckland">
   <div class="hero">
-    <img src="assets/hero-room.jpg" alt="Ting Ting in a backbend over a yoga wheel in the studio" fetchpriority="high" style="object-position:50% 100%">
+    <img src="assets/cam-hero.jpg" alt="Ting Ting and her class standing by the studio windows" fetchpriority="high">
     <div class="hero-copy">
       <h1><span class="zh">“瑜伽是透过对身体的理解，<br>进而达到自我觉知与实现。”</span><span class="en">“Yoga is self-realization through<br>understanding of the body.”</span></h1>
       <p class="by">— B.K.S. Iyengar</p>
@@ -881,7 +899,7 @@ a.post.post-row:hover{transform:none;box-shadow:none}
     </div>
   </section>
 
-  <figure class="wide-photo"><img src="assets/class-warrior.jpg" alt="A class holding warrior pose by the windows" loading="lazy"></figure>
+  <figure class="wide-photo"><img src="assets/cam-band.jpg" alt="A class holding warrior pose by the windows" loading="lazy"></figure>
 
 
   <section class="sec" style="background:var(--card)" aria-labelledby="h-cls">
@@ -899,7 +917,7 @@ a.post.post-row:hover{transform:none;box-shadow:none}
 
   <section class="sec teacher-sec" aria-labelledby="h-teacher">
     <div class="wrap split">
-      <figure class="media port rv" style="margin:0"><img src="assets/teacher-tall.jpg" alt="Ting Ting stretching her arms up by the window" loading="lazy"></figure>
+      <figure class="media port rv" style="margin:0"><img src="assets/cam-teacher.jpg" alt="Ting Ting smiling as she walks through class" loading="lazy"></figure>
       <div class="rv">
         <p class="kicker"><span class="zh">你的老师</span><span class="en">Your teacher</span></p>
         <h2 id="h-teacher">Ting Ting</h2>
@@ -921,7 +939,7 @@ a.post.post-row:hover{transform:none;box-shadow:none}
 
 <!-- ============ IYENGAR ============ -->
 <section class="page" data-page="/iyengar" data-title-zh="艾扬格瑜伽 · 菩提艺术瑜珈 BodhiArts" data-title-en="Iyengar yoga · BodhiArts Yoga">
-  <div class="banner photo"><img src="assets/head-iyengar.jpg" alt="Hands reaching past a cork block in a seated forward bend" style="object-position:50% 45%"><div class="wrap">
+  <div class="banner photo right"><img src="assets/cam-iyengar.jpg" alt="Ting Ting turning in a side stretch by the window"><div class="wrap">
     <h1><span class="zh">艾扬格瑜伽</span><span class="en">Iyengar yoga</span></h1>
     <p class="lede"><span class="zh">精准、辅具、编排、停留，适合每一种身体。</span><span class="en">Precision, props, sequence and timing, for every body.</span></p>
   </div></div>
@@ -955,9 +973,9 @@ a.post.post-row:hover{transform:none;box-shadow:none}
     <p class="lede"><span class="zh">认证艾扬格瑜伽老师 · 中英双语教学</span><span class="en">Certified Iyengar Yoga Teacher · Mandarin and English</span></p>
   </div></div>
   <section class="tall-sec"><div class="wrap"><ul class="tall">
-    <li><img src="assets/tall-forward.jpg?v=2" alt="Ting Ting in a seated forward bend with a strap" width="880" height="1100"><b><span class="zh">觉察</span><span class="en">Awareness</span></b></li>
-    <li><img src="assets/tall-hand.jpg" alt="A hand resting on a cork block" width="880" height="1100"><b><span class="zh">精准</span><span class="en">Precision</span></b></li>
-    <li><img src="assets/tall-bridge.jpg?v=2" alt="Ting Ting in a bridge pose with one leg raised" width="880" height="1100"><b><span class="zh">韧性</span><span class="en">Resilience</span></b></li>
+    <li><img src="assets/cam-aware.jpg" alt="Ting Ting looking down in class" width="880" height="1100"><b><span class="zh">觉察</span><span class="en">Awareness</span></b></li>
+    <li><img src="assets/cam-hands.jpg" alt="Arms and hands reaching forward in class" width="880" height="1100"><b><span class="zh">精准</span><span class="en">Precision</span></b></li>
+    <li><img src="assets/cam-plank.jpg" alt="Ting Ting holding a side stretch on one arm" width="880" height="1100"><b><span class="zh">韧性</span><span class="en">Resilience</span></b></li>
   </ul></div></section>
   <section class="sec"><div class="wrap about-grid">
     <div class="prose">
@@ -1132,7 +1150,7 @@ a.post.post-row:hover{transform:none;box-shadow:none}
 
 <!-- ============ CLASSES ============ -->
 <section class="page" data-page="/classes" data-title-zh="课程与地点 · 菩提艺术瑜珈 BodhiArts" data-title-en="Classes and location · BodhiArts Yoga">
-  <div class="banner photo"><img src="assets/head-classes.jpg" alt="A wide-legged forward bend on a mat, hands spread" style="object-position:50% 14%"><div class="wrap">
+  <div class="banner photo"><img src="assets/cam-classes.jpg" alt="A class in a lunge, folded blankets in front" style="object-position:30% 50%"><div class="wrap">
     <h1><span class="zh">课程、时间与地点</span><span class="en">Classes, times &amp; location</span></h1>
     <p class="lede"><span class="zh">小班团体课和私教课，都适合初学者，辅具全部提供。</span><span class="en">Small group and private classes, all suitable for beginners, all props provided.</span></p>
   </div></div>

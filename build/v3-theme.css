@@ -336,3 +336,21 @@ a.post.post-row:hover{transform:none;box-shadow:none}
   .poses::-webkit-scrollbar{display:none}
   .poses li{flex:0 0 74%;scroll-snap-align:start}
 }
+
+/* Camera photo set */
+.hero>img{object-position:50% 0%!important}
+.banner.photo.right>img{object-position:50% 22%}
+@media (min-width:901px){.banner.photo.right .wrap>*{margin-left:62%}}
+@media (max-width:900px){
+  .hero>img{aspect-ratio:3/2;object-position:40% 0%!important}
+  .banner.photo.right>img{object-position:46% 30%}
+}
+
+@media (min-width:901px){
+  .hero>img{top:71px;height:calc(100% - 71px);transform-origin:50% 0}
+  .hero::after{background:linear-gradient(90deg,rgba(42,37,33,0) 22%,rgba(42,37,33,.5) 42%,rgba(42,37,33,.5) 78%,rgba(42,37,33,.3) 100%)}
+  .hero-copy{text-align:left;margin:0 0 auto 40%;padding:150px 32px 40px 0;max-width:none}
+  .hero-copy h1,:root[lang="zh-Hant"] .hero-copy h1{font-size:clamp(30px,3.3vw,54px)}
+  .hero-copy .by,.hero-copy .sub{margin-left:0;margin-right:0}
+  .hero-acts{justify-content:flex-start}
+}
