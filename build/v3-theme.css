@@ -300,3 +300,16 @@ a.post.post-row:hover{transform:none;box-shadow:none}
 
 .banner.photo{min-height:max(min(68vh,620px),36vw)}
 @media (max-width:900px){.banner.photo{min-height:440px}}
+
+/* About header: bodhi leaves, red to green */
+.banner.leafy{background:var(--ink);border-bottom:0;min-height:min(62vh,540px)}
+.banner.leafy .leaves{position:absolute;right:max(24px,calc(50vw - 720px));top:calc(50% + 36px);transform:translateY(-50%);width:min(46vw,600px);height:auto}
+.banner.leafy .wrap{position:relative}
+.banner.leafy h1,:root[lang="zh-Hant"] .banner.leafy h1{color:#fff}
+.banner.leafy .lede{color:rgba(255,255,255,.85)}
+@media (min-width:901px){.banner.leafy h1{font-size:clamp(38px,4.4vw,64px)}}
+@media (max-width:900px){
+  .banner.leafy{min-height:0}
+  .banner.leafy .leaves{top:84px;right:auto;left:50%;transform:translateX(-50%);width:min(88vw,440px)}
+  .banner.leafy .wrap{padding-top:calc(min(88vw,440px)*.656 + 112px)}
+}

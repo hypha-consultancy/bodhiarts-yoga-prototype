@@ -767,6 +767,19 @@ a.post.post-row:hover{transform:none;box-shadow:none}
 .banner.photo{min-height:max(min(68vh,620px),36vw)}
 @media (max-width:900px){.banner.photo{min-height:440px}}
 
+/* About header: bodhi leaves, red to green */
+.banner.leafy{background:var(--ink);border-bottom:0;min-height:min(62vh,540px)}
+.banner.leafy .leaves{position:absolute;right:max(24px,calc(50vw - 720px));top:calc(50% + 36px);transform:translateY(-50%);width:min(46vw,600px);height:auto}
+.banner.leafy .wrap{position:relative}
+.banner.leafy h1,:root[lang="zh-Hant"] .banner.leafy h1{color:#fff}
+.banner.leafy .lede{color:rgba(255,255,255,.85)}
+@media (min-width:901px){.banner.leafy h1{font-size:clamp(38px,4.4vw,64px)}}
+@media (max-width:900px){
+  .banner.leafy{min-height:0}
+  .banner.leafy .leaves{top:84px;right:auto;left:50%;transform:translateX(-50%);width:min(88vw,440px)}
+  .banner.leafy .wrap{padding-top:calc(min(88vw,440px)*.656 + 112px)}
+}
+
 </style>
 </head>
 <body>
@@ -914,7 +927,7 @@ a.post.post-row:hover{transform:none;box-shadow:none}
 
 <!-- ============ ABOUT ============ -->
 <section class="page" data-page="/about" data-title-zh="关于老师 · 菩提艺术瑜珈 BodhiArts" data-title-tc="關於老師 · 菩提藝術瑜珈 BodhiArts" data-title-en="About Ting Ting · BodhiArts Yoga">
-  <div class="banner"><div class="wrap">
+  <div class="banner leafy"><svg class="leaves" viewBox="0 0 640 420" aria-hidden="true" focusable="false"><defs><linearGradient id="lf1" x1="0" y1="0" x2=".7" y2="1"><stop offset="0" stop-color="#b5603a"/><stop offset="1" stop-color="#8a4022"/></linearGradient><linearGradient id="lf2" x1="0" y1="0" x2=".7" y2="1"><stop offset="0" stop-color="#c08a4c"/><stop offset="1" stop-color="#8c6a38"/></linearGradient><linearGradient id="lf3" x1="0" y1="0" x2=".7" y2="1"><stop offset="0" stop-color="#8a9a6a"/><stop offset="1" stop-color="#56694a"/></linearGradient></defs><g fill="none" stroke="#f3eee5" stroke-linecap="round"><g transform="translate(6 150) rotate(-24 50 70) scale(1.45)"><path d="M50 112 C40 116 30 115 22 108 C11 99 7 86 9 73 C12 56 26 45 38 34 C45 27 49 17 50 5 C51 17 55 27 62 34 C74 45 88 56 91 73 C93 86 89 99 78 108 C70 115 60 116 50 112 Z" fill="url(#lf1)"/><path d="M50 40 Q46 42 36 49M50 40 Q54 42 64 49M50 54 Q40.5 56 25 67M50 54 Q59.5 56 75 67M50 68 Q36 70 16 83M50 68 Q64 70 84 83M50 82 Q35 84 14 96M50 82 Q65 84 86 96M50 95 Q38 97 20 106M50 95 Q62 97 80 106" stroke-width=".7" opacity=".55"/><path d="M50 14 C50.6 60 49.6 100 50 112 C50.4 124 52 134 57 143" stroke-width="1.3" opacity=".85"/></g><g transform="translate(176 92) rotate(-5 50 70) scale(1.9)"><path d="M50 112 C40 116 30 115 22 108 C11 99 7 86 9 73 C12 56 26 45 38 34 C45 27 49 17 50 5 C51 17 55 27 62 34 C74 45 88 56 91 73 C93 86 89 99 78 108 C70 115 60 116 50 112 Z" fill="url(#lf2)"/><path d="M50 40 Q46 42 36 49M50 40 Q54 42 64 49M50 54 Q40.5 56 25 67M50 54 Q59.5 56 75 67M50 68 Q36 70 16 83M50 68 Q64 70 84 83M50 82 Q35 84 14 96M50 82 Q65 84 86 96M50 95 Q38 97 20 106M50 95 Q62 97 80 106" stroke-width=".7" opacity=".55"/><path d="M50 14 C50.6 60 49.6 100 50 112 C50.4 124 52 134 57 143" stroke-width="1.3" opacity=".85"/></g><g transform="translate(392 18) rotate(16 50 70) scale(2.35)"><path d="M50 112 C40 116 30 115 22 108 C11 99 7 86 9 73 C12 56 26 45 38 34 C45 27 49 17 50 5 C51 17 55 27 62 34 C74 45 88 56 91 73 C93 86 89 99 78 108 C70 115 60 116 50 112 Z" fill="url(#lf3)"/><path d="M50 40 Q46 42 36 49M50 40 Q54 42 64 49M50 54 Q40.5 56 25 67M50 54 Q59.5 56 75 67M50 68 Q36 70 16 83M50 68 Q64 70 84 83M50 82 Q35 84 14 96M50 82 Q65 84 86 96M50 95 Q38 97 20 106M50 95 Q62 97 80 106" stroke-width=".7" opacity=".55"/><path d="M50 14 C50.6 60 49.6 100 50 112 C50.4 124 52 134 57 143" stroke-width="1.3" opacity=".85"/></g></g></svg><div class="wrap">
     <h1><span class="zh">关于 Ting&nbsp;Ting 老师</span><span class="tc">關於 Ting&nbsp;Ting 老師</span><span class="en">About Ting Ting</span></h1>
     <p class="lede"><span class="zh">认证艾扬格瑜伽老师 · 中英双语教学</span><span class="tc">認證艾揚格瑜珈老師 · 中英雙語教學</span><span class="en">Certified Iyengar Yoga Teacher · Mandarin and English</span></p>
   </div></div>
