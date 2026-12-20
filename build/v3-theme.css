@@ -326,3 +326,13 @@ a.post.post-row:hover{transform:none;box-shadow:none}
   .tall::-webkit-scrollbar{display:none}
   .tall li{flex:0 0 74%;scroll-snap-align:start}
 }
+
+/* Home: tall photos */
+.poses{gap:40px}
+.poses .sq{aspect-ratio:4/5}
+@media (max-width:900px){.poses{grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}}
+@media (max-width:620px){
+  .poses{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;margin:0 -20px;padding:0 20px;scroll-padding:0 20px;scrollbar-width:none}
+  .poses::-webkit-scrollbar{display:none}
+  .poses li{flex:0 0 74%;scroll-snap-align:start}
+}

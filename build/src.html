@@ -793,6 +793,16 @@ a.post.post-row:hover{transform:none;box-shadow:none}
   .tall li{flex:0 0 74%;scroll-snap-align:start}
 }
 
+/* Home: tall photos */
+.poses{gap:40px}
+.poses .sq{aspect-ratio:4/5}
+@media (max-width:900px){.poses{grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}}
+@media (max-width:620px){
+  .poses{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;margin:0 -20px;padding:0 20px;scroll-padding:0 20px;scrollbar-width:none}
+  .poses::-webkit-scrollbar{display:none}
+  .poses li{flex:0 0 74%;scroll-snap-align:start}
+}
+
 </style>
 </head>
 <body>
@@ -825,7 +835,7 @@ a.post.post-row:hover{transform:none;box-shadow:none}
 <!-- ============ HOME ============ -->
 <section class="page" data-page="/" data-title-zh="菩提艺术瑜珈 BodhiArts · 奥克兰中文艾扬格瑜伽" data-title-en="BodhiArts Yoga · Iyengar yoga in Mandarin and English, Auckland">
   <div class="hero">
-    <img src="assets/hero.jpg" alt="Ting Ting in a backbend over a yoga wheel in the studio" fetchpriority="high" style="object-position:50% 100%">
+    <img src="assets/hero-room.jpg" alt="Ting Ting in a backbend over a yoga wheel in the studio" fetchpriority="high" style="object-position:50% 100%">
     <div class="hero-copy">
       <h1><span class="zh">“瑜伽是透过对身体的理解，<br>进而达到自我觉知与实现。”</span><span class="en">“Yoga is self-realization through<br>understanding of the body.”</span></h1>
       <p class="by">— B.K.S. Iyengar</p>
@@ -864,9 +874,9 @@ a.post.post-row:hover{transform:none;box-shadow:none}
         <h2 id="h-poses"><span class="zh">借助辅具，<br class="m-br">每个体式都能做到位</span><span class="en">With props, every pose is within reach</span></h2>
       </div>
       <ol class="poses">
-        <li class="rv"><figure class="sq"><img src="assets/pose-halfmoon.jpg?v=2" alt="Ting Ting practising at the trestle with a block" loading="lazy"></figure><b><span class="zh">木马</span><span class="en">Trestle</span></b><span class="pz-prop"><span class="zh">托住抬起的腿，站得更稳。</span><span class="en">Holds the lifted leg, so you stand steadier.</span></span></li>
-        <li class="rv"><figure class="sq"><img src="assets/pose-bench.jpg?v=2" alt="Ting Ting practising over a wooden bench with a block" loading="lazy"></figure><b><span class="zh">长凳</span><span class="en">Bench</span></b><span class="pz-prop"><span class="zh">托住身体，后弯时更省力。</span><span class="en">Carries your weight, so backbends take less effort.</span></span></li>
-        <li class="rv"><figure class="sq"><img src="assets/pose-chest.jpg?v=2" alt="Ting Ting lying back over a block" loading="lazy"></figure><b><span class="zh">瑜伽砖</span><span class="en">Block</span></b><span class="pz-prop"><span class="zh">垫在背后，帮助舒展胸口。</span><span class="en">Sits under the back to help open the chest.</span></span></li>
+        <li class="rv"><figure class="sq"><img src="assets/home-trestle.jpg" alt="Ting Ting with one leg on the trestle and arms raised" loading="lazy"></figure><b><span class="zh">木马</span><span class="en">Trestle</span></b><span class="pz-prop"><span class="zh">托住抬起的腿，站得更稳。</span><span class="en">Holds the lifted leg, so you stand steadier.</span></span></li>
+        <li class="rv"><figure class="sq"><img src="assets/home-bench.jpg" alt="Ting Ting practising over a wooden bench with a block" loading="lazy"></figure><b><span class="zh">长凳</span><span class="en">Bench</span></b><span class="pz-prop"><span class="zh">托住身体，后弯时更省力。</span><span class="en">Carries your weight, so backbends take less effort.</span></span></li>
+        <li class="rv"><figure class="sq"><img src="assets/home-block.jpg" alt="Ting Ting lying back over a block" loading="lazy"></figure><b><span class="zh">瑜伽砖</span><span class="en">Block</span></b><span class="pz-prop"><span class="zh">垫在背后，帮助舒展胸口。</span><span class="en">Sits under the back to help open the chest.</span></span></li>
       </ol>
     </div>
   </section>
@@ -889,7 +899,7 @@ a.post.post-row:hover{transform:none;box-shadow:none}
 
   <section class="sec teacher-sec" aria-labelledby="h-teacher">
     <div class="wrap split">
-      <figure class="media port rv" style="margin:0"><img src="assets/tingting-portrait.jpg" alt="Ting Ting in class" loading="lazy" style="object-position:52% 40%"></figure>
+      <figure class="media port rv" style="margin:0"><img src="assets/teacher-tall.jpg" alt="Ting Ting stretching her arms up by the window" loading="lazy"></figure>
       <div class="rv">
         <p class="kicker"><span class="zh">你的老师</span><span class="en">Your teacher</span></p>
         <h2 id="h-teacher">Ting Ting</h2>
@@ -911,7 +921,7 @@ a.post.post-row:hover{transform:none;box-shadow:none}
 
 <!-- ============ IYENGAR ============ -->
 <section class="page" data-page="/iyengar" data-title-zh="艾扬格瑜伽 · 菩提艺术瑜珈 BodhiArts" data-title-en="Iyengar yoga · BodhiArts Yoga">
-  <div class="banner photo"><img src="assets/iyengar-header.jpg" alt="Ting Ting practising with the trestle and a block" style="object-position:22% 12%"><div class="wrap">
+  <div class="banner photo"><img src="assets/head-iyengar.jpg" alt="Hands reaching past a cork block in a seated forward bend" style="object-position:50% 45%"><div class="wrap">
     <h1><span class="zh">艾扬格瑜伽</span><span class="en">Iyengar yoga</span></h1>
     <p class="lede"><span class="zh">精准、辅具、编排、停留，适合每一种身体。</span><span class="en">Precision, props, sequence and timing, for every body.</span></p>
   </div></div>
@@ -945,9 +955,9 @@ a.post.post-row:hover{transform:none;box-shadow:none}
     <p class="lede"><span class="zh">认证艾扬格瑜伽老师 · 中英双语教学</span><span class="en">Certified Iyengar Yoga Teacher · Mandarin and English</span></p>
   </div></div>
   <section class="tall-sec"><div class="wrap"><ul class="tall">
-    <li><img src="assets/tall-forward.jpg" alt="Ting Ting in a seated forward bend with a strap" width="880" height="1100"><b><span class="zh">觉察</span><span class="en">Awareness</span></b></li>
+    <li><img src="assets/tall-forward.jpg?v=2" alt="Ting Ting in a seated forward bend with a strap" width="880" height="1100"><b><span class="zh">觉察</span><span class="en">Awareness</span></b></li>
     <li><img src="assets/tall-hand.jpg" alt="A hand resting on a cork block" width="880" height="1100"><b><span class="zh">精准</span><span class="en">Precision</span></b></li>
-    <li><img src="assets/tall-bridge.jpg" alt="Ting Ting in a bridge pose with one leg raised" width="880" height="1100"><b><span class="zh">韧性</span><span class="en">Resilience</span></b></li>
+    <li><img src="assets/tall-bridge.jpg?v=2" alt="Ting Ting in a bridge pose with one leg raised" width="880" height="1100"><b><span class="zh">韧性</span><span class="en">Resilience</span></b></li>
   </ul></div></section>
   <section class="sec"><div class="wrap about-grid">
     <div class="prose">
@@ -1122,7 +1132,7 @@ a.post.post-row:hover{transform:none;box-shadow:none}
 
 <!-- ============ CLASSES ============ -->
 <section class="page" data-page="/classes" data-title-zh="课程与地点 · 菩提艺术瑜珈 BodhiArts" data-title-en="Classes and location · BodhiArts Yoga">
-  <div class="banner photo"><img src="assets/class-warrior.jpg" alt="A class holding warrior pose by the windows" style="object-position:30% 12%"><div class="wrap">
+  <div class="banner photo"><img src="assets/head-classes.jpg" alt="A wide-legged forward bend on a mat, hands spread" style="object-position:50% 14%"><div class="wrap">
     <h1><span class="zh">课程、时间与地点</span><span class="en">Classes, times &amp; location</span></h1>
     <p class="lede"><span class="zh">小班团体课和私教课，都适合初学者，辅具全部提供。</span><span class="en">Small group and private classes, all suitable for beginners, all props provided.</span></p>
   </div></div>
@@ -1201,7 +1211,7 @@ a.post.post-row:hover{transform:none;box-shadow:none}
 
 <!-- ============ BLOG ============ -->
 <section class="page" data-page="/blog" data-title-zh="文章 · 菩提艺术瑜珈 BodhiArts" data-title-en="Blog · BodhiArts Yoga">
-  <div class="banner photo"><img src="assets/forward-props.jpg" alt="Ting Ting in a seated forward bend with a strap and block" style="object-position:50% 8%"><div class="wrap">
+  <div class="banner photo"><img src="assets/head-blog.jpg" alt="Resting on a folded blanket in the sun" style="object-position:40% 62%"><div class="wrap">
     <h1><span class="zh">文章</span><span class="en">Blog</span></h1>
     <blockquote class="lede quote"><p>“It is your practice that brings the secrets to you…”</p><footer>— Geeta Iyengar</footer></blockquote>
   </div></div>
