@@ -821,6 +821,10 @@ a.post.post-row:hover{transform:none;box-shadow:none}
   .hero-acts{justify-content:flex-start}
 }
 
+/* Lighter photo header: shade only behind the title */
+.banner.photo.light::after{background:radial-gradient(ellipse 62% 95% at 12% 100%,rgba(52,40,31,.74) 0%,rgba(52,40,31,.5) 45%,rgba(52,40,31,0) 100%)}
+@media (max-width:900px){.banner.photo.light::after{background:linear-gradient(180deg,rgba(52,40,31,0) 25%,rgba(52,40,31,.62) 68%,rgba(52,40,31,.7) 100%)}}
+
 </style>
 </head>
 <body>
@@ -1229,7 +1233,7 @@ a.post.post-row:hover{transform:none;box-shadow:none}
 
 <!-- ============ BLOG ============ -->
 <section class="page" data-page="/blog" data-title-zh="文章 · 菩提艺术瑜珈 BodhiArts" data-title-tc="文章 · 菩提藝術瑜珈 BodhiArts" data-title-en="Blog · BodhiArts Yoga">
-  <div class="banner photo"><img src="assets/cam-blog.jpg" alt="Folded blankets, bolsters and blocks on the studio floor" style="object-position:38% 60%"><div class="wrap">
+  <div class="banner photo light"><img src="assets/cam-blog.jpg?v=2" alt="Folded blankets, bolsters and blocks on the studio floor" style="object-position:38% 60%"><div class="wrap">
     <h1><span class="zh">文章</span><span class="tc">文章</span><span class="en">Blog</span></h1>
     <blockquote class="lede quote"><p>“It is your practice that brings the secrets to you…”</p><footer>— Geeta Iyengar</footer></blockquote>
   </div></div>

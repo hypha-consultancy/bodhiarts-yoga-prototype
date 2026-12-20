@@ -354,3 +354,7 @@ a.post.post-row:hover{transform:none;box-shadow:none}
   .hero-copy .by,.hero-copy .sub{margin-left:0;margin-right:0}
   .hero-acts{justify-content:flex-start}
 }
+
+/* Lighter photo header: shade only behind the title */
+.banner.photo.light::after{background:radial-gradient(ellipse 62% 95% at 12% 100%,rgba(52,40,31,.74) 0%,rgba(52,40,31,.5) 45%,rgba(52,40,31,0) 100%)}
+@media (max-width:900px){.banner.photo.light::after{background:linear-gradient(180deg,rgba(52,40,31,0) 25%,rgba(52,40,31,.62) 68%,rgba(52,40,31,.7) 100%)}}
