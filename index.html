@@ -830,6 +830,30 @@ a.post.post-row:hover{transform:none;box-shadow:none}
   .banner.photo.right.light::after{background:radial-gradient(ellipse 58% 95% at 78% 100%,rgba(52,40,31,.7) 0%,rgba(52,40,31,.48) 45%,rgba(52,40,31,0) 100%)}
 }
 
+/* Equal-width hero buttons */
+.hero-acts,.close-acts{display:grid;grid-template-columns:1fr 1fr;width:max-content;max-width:100%}
+.hero-acts .btn,.close-acts .btn{white-space:nowrap;justify-content:center}
+@media (max-width:900px){
+  .hero-acts{margin:0 auto}
+  .top.solid.open .nav a[aria-current="page"]{padding:14px 4px;font-size:15px}
+}
+@media (max-width:620px){
+  .hero-acts,.close-acts{width:100%;gap:10px}
+  .hero-acts .btn,.close-acts .btn{padding:0 6px;font-size:11.5px;letter-spacing:.06em}
+  .hero-acts .btn svg{display:none}
+}
+@media (max-width:350px){.hero-acts,.close-acts{grid-template-columns:1fr}}
+
+@media (min-width:901px){.close-in{grid-template-columns:minmax(0,1fr) auto}.close-acts{flex:none;max-width:none}}
+.nav a,.top .btn{white-space:nowrap}
+@media (min-width:901px) and (max-width:1120px){
+  .top-in{padding:0 20px;gap:14px}
+  .nav{gap:0}
+  .nav a,.nav a[aria-current="page"],.top.solid .nav a[aria-current="page"]{padding:8px 8px;font-size:12px;letter-spacing:.06em}
+  .top .btn{padding:0 14px;letter-spacing:.06em}
+  .hero-acts .btn{padding:0 14px;letter-spacing:.08em}
+}
+
 </style>
 </head>
 <body>
@@ -851,7 +875,7 @@ a.post.post-row:hover{transform:none;box-shadow:none}
     </nav>
     <div class="top-right">
       <div class="lang" role="group" aria-label="Language"><button type="button" data-lang="zh-Hant" aria-pressed="true">繁</button><button type="button" data-lang="zh-Hans" aria-pressed="false">简</button><button type="button" data-lang="en" aria-pressed="false">EN</button></div>
-      <a class="btn btn-primary btn-book" href="#/book"><span class="zh">预约</span><span class="tc">預約</span><span class="en">Book</span></a>
+      <a class="btn btn-primary btn-book" href="#/book"><span class="zh">预约</span><span class="tc">預約</span><span class="en">Book a class</span></a>
       <button class="menu-btn" type="button" aria-expanded="false" aria-controls="top" aria-label="Menu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M4 9h16M4 15h16"/></svg></button>
     </div>
   </div>
@@ -864,7 +888,7 @@ a.post.post-row:hover{transform:none;box-shadow:none}
   <div class="hero">
     <img src="assets/cam-hero.jpg?v=2" alt="Ting Ting and her class standing by the studio windows" fetchpriority="high">
     <div class="hero-copy">
-      <h1><span class="zh">“瑜伽是透过对身体的理解，<br>进而达到自我觉知与实现。”</span><span class="tc">「瑜珈是透過對身體的理解，<br>進而達到自我覺知與實現。」</span><span class="en">“Yoga is self-realization through<br>understanding of the body.”</span></h1>
+      <h1><span class="zh">“瑜伽是透过对身体的理解，<br>进而达到自我觉知与实现。”</span><span class="tc">「瑜珈是透過對身體的理解，<br>進而達到自我覺知與實現。」</span><span class="en">“Yoga is self-realization through <br>understanding of the body.”</span></h1>
       <p class="by">— B.K.S. Iyengar</p>
       <p class="sub"><span class="zh">用中文，把艾扬格瑜伽讲清楚。</span><span class="tc">用中文，把艾揚格瑜珈講清楚。</span><span class="en">Yoga classes practiced in bilingual (Mandarin &amp; English).</span><br><span class="zh">奥克兰 New Lynn · 小班团体课 · 私教课 · 辅具全部提供</span><span class="tc">奧克蘭 New Lynn · 小班團體課 · 私教課 · 輔具全部提供</span><span class="en">New Lynn, Auckland · Small group classes · Private classes · All props provided</span></p>
       <div class="hero-acts">
@@ -918,7 +942,7 @@ a.post.post-row:hover{transform:none;box-shadow:none}
         <p class="small"><span class="zh">小班，适合初学者。上完课再付款。</span><span class="tc">小班，適合初學者。上完課再付款。</span><span class="en">Small classes, suitable for beginners. Pay after class.</span></p>
       </div>
       <div class="menu">
-        <div class="menu-row rv"><div><h3>New Lynn<span class="tag"><span class="zh">适合第一次</span><span class="tc">適合第一次</span><span class="en">Best first class</span></span></h3><p class="where"><span class="zh">周二 18:00–19:00（中英双语）<br>周五 08:30–09:30（中文）</span><span class="tc">週二 18:00–19:00（中英雙語）<br>週五 08:30–09:30（中文）</span><span class="en">Tue 6–7pm (bilingual)<br>Fri 8:30–9:30am (Mandarin)</span></p></div><p class="d"><span class="zh">小班团体课，从站立体式和基本排列学起。</span><span class="tc">小班團體課，從站立體式和基本排列學起。</span><span class="en">A small group class. Learn standing poses and basic alignment.</span></p><div class="price num">NZ$10<small><span class="zh">每次 · 与 Auckland Council Whau Local Board 合作</span><span class="tc">每次 · 與 Auckland Council Whau Local Board 合作</span><span class="en">per class · in partnership with Auckland Council Whau Local Board</span></small></div><div class="go"><a class="btn btn-line" href="#/book?c=group"><span class="zh">预约</span><span class="tc">預約</span><span class="en">Book</span></a></div></div>
+        <div class="menu-row rv"><div><h3>New Lynn<span class="tag"><span class="zh">适合第一次</span><span class="tc">適合第一次</span><span class="en">Best first class</span></span></h3><p class="where"><span class="zh">周二 18:00–19:00（中英双语）<br>周五 08:30–09:30（中文）</span><span class="tc">週二 18:00–19:00（中英雙語）<br>週五 08:30–09:30（中文）</span><span class="en">Tue 6–7pm (bilingual)<br>Fri 8:30–9:30am (Mandarin)</span></p></div><p class="d"><span class="zh">小班团体课，从站立体式和基本排列学起。</span><span class="tc">小班團體課，從站立體式和基本排列學起。</span><span class="en">A small group class. Learn standing poses and basic alignment.</span></p><div class="price num">NZ$10<small><span class="zh">每次 · 与 Auckland Council Whau Local Board 合作</span><span class="tc">每次 · 與 Auckland Council Whau Local Board 合作</span><span class="en">per class · in partnership with Auckland Council Whau Local Board</span></small></div><div class="go"><a class="btn btn-line" href="#/book?c=group"><span class="zh">预约</span><span class="tc">預約</span><span class="en">Book a class</span></a></div></div>
       </div>
       <p class="private-note"><span class="zh">私教课请联系 Ting Ting 老师另约时间。</span><span class="tc">私教課請聯絡 Ting Ting 老師另約時間。</span><span class="en">Private classes are available by contacting Ting Ting to arrange a time.</span> <a class="link-arrow" href="#/book?c=private"><span class="zh">联系老师</span><span class="tc">聯絡老師</span><span class="en">Contact Ting Ting</span></a></p>
     </div>
@@ -1169,14 +1193,14 @@ a.post.post-row:hover{transform:none;box-shadow:none}
         <p class="where-l"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M8 14s5-4.3 5-8A5 5 0 0 0 3 6c0 3.7 5 8 5 8Z"/><circle cx="8" cy="6" r="1.8"/></svg><span>New Lynn Community Centre, Meeting Room 1</span></p>
         <p><span class="pill g"><span class="zh">适合第一次</span><span class="tc">適合第一次</span><span class="en">Best first class</span></span><span class="pill"><span class="zh">小班</span><span class="tc">小班</span><span class="en">Small group</span></span><span class="pill"><span class="zh">中文 / 中英双语</span><span class="tc">中文 / 中英雙語</span><span class="en">Mandarin / bilingual</span></span></p></div>
       <ul><li><span class="zh">周二 晚上 6:00–7:00 · 中英双语</span><span class="tc">週二 晚上 6:00–7:00 · 中英雙語</span><span class="en">Tuesday 6:00–7:00pm · Mandarin &amp; English</span></li><li><span class="zh">周五 早上 8:30–9:30 · 中文</span><span class="tc">週五 早上 8:30–9:30 · 中文</span><span class="en">Friday 8:30–9:30am · Mandarin</span></li><li><span class="zh">从站立体式开始，学会基本的排列</span><span class="tc">從站立體式開始，學會基本的排列</span><span class="en">Starts with standing poses and basic alignment</span></li></ul>
-      <div class="price-box"><span class="amt num">NZ$10</span><span class="per"><span class="zh">每次</span><span class="tc">每次</span><span class="en">per class</span></span><a class="btn btn-primary" href="#/book?c=group"><span class="zh">预约团体课</span><span class="tc">預約團體課</span><span class="en">Book</span></a></div>
+      <div class="price-box"><span class="amt num">NZ$10</span><span class="per"><span class="zh">每次</span><span class="tc">每次</span><span class="en">per class</span></span><a class="btn btn-primary" href="#/book?c=group"><span class="zh">预约团体课</span><span class="tc">預約團體課</span><span class="en">Book group class</span></a></div>
     </article>
     <article class="class-row">
       <div><h2><span class="zh">私教课</span><span class="tc">私教課</span><span class="en">Private class</span></h2>
         <p class="where-l"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M8 14s5-4.3 5-8A5 5 0 0 0 3 6c0 3.7 5 8 5 8Z"/><circle cx="8" cy="6" r="1.8"/></svg><span><span class="zh">老师家中，辅具齐全</span><span class="tc">老師家中，輔具齊全</span><span class="en">Ting Ting's home studio, fully equipped</span></span></p>
         <p><span class="pill"><span class="zh">时间另约</span><span class="tc">時間另約</span><span class="en">By appointment</span></span><span class="pill"><span class="zh">可全程中文</span><span class="tc">可全程中文</span><span class="en">Fully in Mandarin on request</span></span></p></div>
       <ul><li><span class="zh">按你的身体状况安排体式，适合有旧伤、想打好基础或想深入练习的人</span><span class="tc">按你的身體狀況安排體式，適合有舊傷、想打好基礎或想深入練習的人</span><span class="en">Poses planned around your body: for old injuries, a solid foundation, or deeper practice</span></li><li><span class="zh">预约确认后告诉你地址</span><span class="tc">預約確認後告訴你地址</span><span class="en">Address sent when your booking is confirmed</span></li></ul>
-      <div class="price-box"><span class="amt num">NZ$90</span><span class="per"><span class="zh">每节 · 2027 年起新学生</span><span class="tc">每節 · 2027 年起新學生</span><span class="en">per session · new students from 2027</span></span><a class="btn btn-line" href="#/book?c=private"><span class="zh">预约私教课</span><span class="tc">預約私教課</span><span class="en">Book</span></a></div>
+      <div class="price-box"><span class="amt num">NZ$90</span><span class="per"><span class="zh">每节 · 2027 年起新学生</span><span class="tc">每節 · 2027 年起新學生</span><span class="en">per session · new students from 2027</span></span><a class="btn btn-line" href="#/book?c=private"><span class="zh">预约私教课</span><span class="tc">預約私教課</span><span class="en">Book private class</span></a></div>
     </article>
   </div></section>
 
@@ -1782,7 +1806,7 @@ a.post.post-row:hover{transform:none;box-shadow:none}
   <div class="foot-in">
     <div><a href="#/" aria-label="BodhiArts Yoga"><span class="foot-brand"><svg class="foot-mark" width="45" height="60" viewBox="8 0 104 140" fill="none" stroke="currentColor" stroke-width="4.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M60 4 C59 21 53 32 42 42 C26 56 13 70 13 90 C13 107 25 118 40 118 C49 118 56 115 60 110"/><path d="M60 4 C61 21 67 32 78 42 C94 56 107 70 107 90 C107 107 95 118 80 118 C71 118 64 115 60 110"/><path d="M60 79 L60 136"/><path d="M38 60 C43 70 51 77 60 79 C69 77 77 70 82 60"/><circle cx="60" cy="58" r="8.2" fill="currentColor" stroke="none"/></svg><span><span class="fb-en">BodhiArts</span><span class="fb-sub">Iyengar Yoga</span><span class="fb-zh">菩提藝術瑜珈</span></span></span></a>
       <p style="margin-top:18px"><span class="zh">奥克兰 New Lynn 的中英双语艾扬格瑜伽。</span><span class="tc">奧克蘭 New Lynn 的中英雙語艾揚格瑜珈。</span><span class="en">Iyengar yoga in Mandarin and English, New Lynn, Auckland.</span></p></div>
-    <div><h4><span class="zh">网站</span><span class="tc">網站</span><span class="en">Site</span></h4><ul><li><a href="#/iyengar"><span class="zh">艾扬格瑜伽</span><span class="tc">艾揚格瑜珈</span><span class="en">Iyengar yoga</span></a></li><li><a href="#/about"><span class="zh">关于老师</span><span class="tc">關於老師</span><span class="en">About</span></a></li><li><a href="#/classes"><span class="zh">课程与地点</span><span class="tc">課程與地點</span><span class="en">Classes &amp; location</span></a></li><li><a href="#/blog"><span class="zh">文章</span><span class="tc">文章</span><span class="en">Blog</span></a></li><li><a href="#/book"><span class="zh">预约</span><span class="tc">預約</span><span class="en">Book</span></a></li></ul></div>
+    <div><h4><span class="zh">网站</span><span class="tc">網站</span><span class="en">Site</span></h4><ul><li><a href="#/iyengar"><span class="zh">艾扬格瑜伽</span><span class="tc">艾揚格瑜珈</span><span class="en">Iyengar yoga</span></a></li><li><a href="#/about"><span class="zh">关于老师</span><span class="tc">關於老師</span><span class="en">About</span></a></li><li><a href="#/classes"><span class="zh">课程与地点</span><span class="tc">課程與地點</span><span class="en">Classes &amp; location</span></a></li><li><a href="#/blog"><span class="zh">文章</span><span class="tc">文章</span><span class="en">Blog</span></a></li><li><a href="#/book"><span class="zh">预约</span><span class="tc">預約</span><span class="en">Book a class</span></a></li></ul></div>
     <div><h4><span class="zh">联系</span><span class="tc">聯絡</span><span class="en">Contact</span></h4><ul><li><a href="mailto:bodhiarts.yoga@gmail.com">bodhiarts.yoga@gmail.com</a></li><li><a href="https://www.facebook.com/100056588712518" target="_blank" rel="noopener">Facebook · BodhiArts Yoga Yard</a></li><li><a href="https://iyengar-yoga.org.nz/author/leightingtinghotmail-com/" target="_blank" rel="noopener">Iyengar Yoga New Zealand</a></li><li>45 Totara Ave, New Lynn, Auckland</li></ul></div>
   </div>
   <p class="note"><span class="zh">原型第三版 · 2026-12-19 · 网址 bodhiartsyoga.com（尚未购买）。照片由 Ting Ting 老师提供。</span><span class="tc">原型第三版 · 2026-12-19 · 網址 bodhiartsyoga.com（尚未購買）。照片由 Ting Ting 老師提供。</span><span class="en">Prototype v3 · 2026-12-19 · Domain bodhiartsyoga.com (not yet purchased). Photos by Ting Ting.</span></p>
@@ -1839,13 +1863,17 @@ a.post.post-row:hover{transform:none;box-shadow:none}
   }
   function title(){var p=document.querySelector(".page.on");if(p)document.title=p.getAttribute("data-title-"+L())||p.getAttribute("data-title-zh")}
   window.addEventListener("hashchange",route);
-  function solid(){var t=document.querySelector(".top");var over=document.querySelector(".page.on .hero,.page.on .banner");t.classList.add("solid");t.classList.toggle("scrolled",scrollY>40)}
+  function solid(){var t=document.querySelector(".top");var over=document.querySelector(".page.on .hero,.page.on .banner");t.classList.add("solid");t.classList.toggle("scrolled",scrollY>40);var pr=document.querySelector(".proto");t.style.top=Math.max(0,(pr?pr.offsetHeight:0)-Math.max(0,scrollY))+"px";if(t.classList.contains("open")&&Math.abs(scrollY-menuY)>24)closeMenu()}
+  var menuY=0;
+  function closeMenu(){document.querySelector(".top").classList.remove("open");document.querySelector(".menu-btn").setAttribute("aria-expanded","false")}
+  window.addEventListener("resize",solid);
+  document.addEventListener("click",function(e){if(!e.target.closest(".top"))closeMenu()});
   window.addEventListener("scroll",solid,{passive:true});
   document.documentElement.classList.add("js");
   if(/still=1/.test(location.search))document.documentElement.classList.add("capture");
   var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target)}})},{rootMargin:"0px 0px -8% 0px"});
   document.querySelectorAll(".rv").forEach(function(el){io.observe(el)});
-  document.querySelector(".menu-btn").addEventListener("click",function(){var t=document.querySelector(".top");var o=t.classList.toggle("open");this.setAttribute("aria-expanded",String(o));solid()});
+  document.querySelector(".menu-btn").addEventListener("click",function(){var t=document.querySelector(".top");var o=t.classList.toggle("open");menuY=scrollY;this.setAttribute("aria-expanded",String(o));solid()});
 
   /* booking: name + email, sent to Ting Ting's inbox */
   var form=document.getElementById("bookForm");
