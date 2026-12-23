@@ -400,7 +400,15 @@ a.post.post-row:hover{transform:none;box-shadow:none}
   .first-photo,.side-photo{max-width:none}
 }
 
-.iy-intro{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,4fr);gap:96px;align-items:center}
-.iy-intro img{display:block;width:100%;height:auto;filter:saturate(.88) sepia(.05)}
-@media (max-width:900px){.iy-intro{grid-template-columns:1fr;gap:36px}.iy-intro img{max-width:420px}}
-@media (max-width:620px){.iy-intro img{max-width:none}}
+.iy-collage{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:32px}
+.iy-collage img{display:block;width:100%;height:auto;object-fit:cover;filter:saturate(.88) sepia(.05)}
+.ic-l,.ic-r{display:flex;flex-direction:column;gap:32px}
+.iy-collage .iy-what{flex:1;display:flex;flex-direction:column;justify-content:center;padding:16px 56px 24px 0}
+@media (max-width:900px){
+  .iy-collage{grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:12px}
+  .ic-l,.ic-r{display:contents}
+  .iy-collage .iy-what{display:block;grid-column:1/-1;padding:0 0 24px}
+  .iy-collage .ic-bolster{grid-column:1/-1}
+  .iy-collage .ic-blocks{aspect-ratio:4/5}
+  .iy-collage .ic-arm{height:100%;min-height:0;object-position:20% 50%}
+}

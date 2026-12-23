@@ -866,10 +866,18 @@ a.post.post-row:hover{transform:none;box-shadow:none}
   .first-photo,.side-photo{max-width:none}
 }
 
-.iy-intro{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,4fr);gap:96px;align-items:center}
-.iy-intro img{display:block;width:100%;height:auto;filter:saturate(.88) sepia(.05)}
-@media (max-width:900px){.iy-intro{grid-template-columns:1fr;gap:36px}.iy-intro img{max-width:420px}}
-@media (max-width:620px){.iy-intro img{max-width:none}}
+.iy-collage{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:32px}
+.iy-collage img{display:block;width:100%;height:auto;object-fit:cover;filter:saturate(.88) sepia(.05)}
+.ic-l,.ic-r{display:flex;flex-direction:column;gap:32px}
+.iy-collage .iy-what{flex:1;display:flex;flex-direction:column;justify-content:center;padding:16px 56px 24px 0}
+@media (max-width:900px){
+  .iy-collage{grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:12px}
+  .ic-l,.ic-r{display:contents}
+  .iy-collage .iy-what{display:block;grid-column:1/-1;padding:0 0 24px}
+  .iy-collage .ic-bolster{grid-column:1/-1}
+  .iy-collage .ic-blocks{aspect-ratio:4/5}
+  .iy-collage .ic-arm{height:100%;min-height:0;object-position:20% 50%}
+}
 
 </style>
 </head>
@@ -979,12 +987,19 @@ a.post.post-row:hover{transform:none;box-shadow:none}
     <h1><span class="zh">艾扬格瑜伽</span><span class="tc">艾揚格瑜珈</span><span class="en">Iyengar yoga</span></h1>
     <p class="lede"><span class="zh">精准、辅具、编排、停留，适合每一种身体。</span><span class="tc">精準、輔具、編排、停留，適合每一種身體。</span><span class="en">Precision, props, sequence and timing, for every body.</span></p>
   </div></div>
-  <section class="sec"><div class="wrap iy-intro"><div class="prose iy-what">
+  <section class="sec"><div class="wrap iy-collage">
+    <div class="ic-l">
+      <div class="prose iy-what">
       <h2><span class="zh">什么是艾扬格瑜伽</span><span class="tc">什麼是艾揚格瑜珈</span><span class="en">What is Iyengar yoga?</span></h2>
       <p><span class="zh">艾扬格瑜伽由印度瑜伽大师 B.K.S. 艾扬格（1918–2014）在浦那创立，是世界上练习最广的瑜伽体系之一。它的特点是<strong>精准的身体排列</strong>、<strong>辅具的使用</strong>、<strong>有顺序的课程编排</strong>和<strong>较长的体式停留</strong>。</span><span class="tc">艾揚格瑜珈由印度瑜珈大師 B.K.S. 艾揚格（1918–2014）在浦那創立，是世界上練習最廣的瑜珈體系之一。它的特點是<strong>精準的身體排列</strong>、<strong>輔具的使用</strong>、<strong>有順序的課程編排</strong>和<strong>較長的體式停留</strong>。</span><span class="en">Iyengar yoga was developed by B.K.S. Iyengar (1918–2014) in Pune, India, and is one of the most widely practised yoga methods in the world. It is known for <strong>precise alignment</strong>, <strong>the use of props</strong>, <strong>carefully sequenced classes</strong> and <strong>holding poses for longer</strong>.</span></p>
       <p><span class="zh">因为有辅具帮助，不同年龄、不同身体条件的人都能练。辅具需要固定放在一个地方，所以老师的课都在固定的教室上。</span><span class="tc">因為有輔具幫助，不同年齡、不同身體條件的人都能練。輔具需要固定放在一個地方，所以老師的課都在固定的教室上。</span><span class="en">Because props adapt each pose, people of every age and body can practise. The props need a permanent home, which is why classes are held in set locations.</span></p>
   </div>
-    <img src="assets/detail-blocks.jpg" alt="A hand resting on a cork yoga block, sunlight across the mat" width="960" height="1200" loading="lazy">
+      <img class="ic-bolster" src="assets/detail-bolster.jpg" alt="A relaxed hand on the floor beside a yellow bolster" width="1400" height="933" loading="lazy">
+    </div>
+    <div class="ic-r">
+      <img class="ic-blocks" src="assets/detail-blocks.jpg" alt="A hand resting on a cork yoga block, sunlight across the mat" width="960" height="1200" loading="lazy">
+      <img class="ic-arm" src="assets/detail-arm.jpg" alt="An outstretched arm against a pale wall in soft light" width="1000" height="667" loading="lazy">
+    </div>
   </div></section>
   <section class="sec" style="padding-top:0" aria-labelledby="h-iy">
     <div class="wrap split text-split">
