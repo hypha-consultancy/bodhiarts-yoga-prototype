@@ -404,6 +404,6 @@ a.post.post-row:hover{transform:none;box-shadow:none}
   .asana{gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;margin:0 -20px;padding:0 20px;scroll-padding:0 20px;scrollbar-width:none}
   .asana::-webkit-scrollbar{display:none}
   .asana li{flex:0 0 auto;scroll-snap-align:start}
-  .asana img{height:340px;width:auto;max-width:none}
+  .asana img{height:235px;width:auto;max-width:none}
   .first-photo,.side-photo{max-width:none}
 }
