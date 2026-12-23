@@ -854,6 +854,26 @@ a.post.post-row:hover{transform:none;box-shadow:none}
   .hero-acts .btn{padding:0 14px;letter-spacing:.08em}
 }
 
+/* December photo set */
+.asana{list-style:none;margin:0;padding:0;display:flex;gap:24px}
+.asana li{flex:var(--r) 1 0;min-width:0}
+.asana img,.side-photo,.first-photo{display:block;width:100%;height:auto;object-fit:cover;filter:saturate(.88) sepia(.05)}
+.asana b{display:block;margin-top:18px;font-family:var(--disp);font-weight:400;font-size:24px;line-height:1.3}
+.asana i{display:block;margin-top:2px;font-size:14px;color:var(--ink-3)}
+.side-photo{margin-top:48px}
+.first-one{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,4fr);gap:96px;align-items:end}
+@media (max-width:900px){
+  .first-one{grid-template-columns:1fr;gap:40px}
+  .first-photo,.side-photo{max-width:420px}
+}
+@media (max-width:620px){
+  .asana{gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;margin:0 -20px;padding:0 20px;scroll-padding:0 20px;scrollbar-width:none}
+  .asana::-webkit-scrollbar{display:none}
+  .asana li{flex:0 0 auto;scroll-snap-align:start}
+  .asana img{height:340px;width:auto;max-width:none}
+  .first-photo,.side-photo{max-width:none}
+}
+
 </style>
 </head>
 <body>
@@ -925,9 +945,9 @@ a.post.post-row:hover{transform:none;box-shadow:none}
         <h2 id="h-poses"><span class="zh">借助辅具，<br class="m-br">每个体式都能做到位</span><span class="en">With props, every pose is within reach</span></h2>
       </div>
       <ol class="poses">
-        <li class="rv"><figure class="sq"><img src="assets/home-trestle.jpg" alt="Ting Ting with one leg on the trestle and arms raised" loading="lazy"></figure><b><span class="zh">木马</span><span class="en">Trestle</span></b><span class="pz-prop"><span class="zh">托住抬起的腿，站得更稳。</span><span class="en">Holds the lifted leg, so you stand steadier.</span></span></li>
-        <li class="rv"><figure class="sq"><img src="assets/home-bench.jpg" alt="Ting Ting practising over a wooden bench with a block" loading="lazy"></figure><b><span class="zh">长凳</span><span class="en">Bench</span></b><span class="pz-prop"><span class="zh">托住身体，后弯时更省力。</span><span class="en">Carries your weight, so backbends take less effort.</span></span></li>
-        <li class="rv"><figure class="sq"><img src="assets/home-block.jpg" alt="Ting Ting lying back over a block" loading="lazy"></figure><b><span class="zh">瑜伽砖</span><span class="en">Block</span></b><span class="pz-prop"><span class="zh">垫在背后，帮助舒展胸口。</span><span class="en">Sits under the back to help open the chest.</span></span></li>
+        <li class="rv"><figure class="sq"><img src="assets/pose-block.jpg" alt="Ting Ting balancing on one leg with a hand on a cork block" loading="lazy"></figure><b><span class="zh">瑜伽砖</span><span class="en">Block</span></b><span class="pz-prop"><span class="zh">把地面垫高，手不用勉强够到地。</span><span class="en">Brings the floor up to your hand, so there is no straining.</span></span></li>
+        <li class="rv"><figure class="sq"><img src="assets/pose-bolster.jpg" alt="Ting Ting lying back with her hips on a bolster and legs raised" loading="lazy"></figure><b><span class="zh">抱枕</span><span class="en">Bolster</span></b><span class="pz-prop"><span class="zh">托住骨盆，抬腿时更省力。</span><span class="en">Supports the hips, so lifting the legs takes less effort.</span></span></li>
+        <li class="rv"><figure class="sq"><img src="assets/pose-wall.jpg" alt="Ting Ting in triangle pose with her back foot braced at the wall" loading="lazy"></figure><b><span class="zh">墙面</span><span class="en">Wall</span></b><span class="pz-prop"><span class="zh">后脚有墙托住，站得更稳。</span><span class="en">Braces the back foot, so you stand steadier.</span></span></li>
       </ol>
     </div>
   </section>
@@ -981,7 +1001,12 @@ a.post.post-row:hover{transform:none;box-shadow:none}
       <p><span class="zh">艾扬格瑜伽由印度瑜伽大师 B.K.S. 艾扬格（1918–2014）在浦那创立，是世界上练习最广的瑜伽体系之一。它的特点是<strong>精准的身体排列</strong>、<strong>辅具的使用</strong>、<strong>有顺序的课程编排</strong>和<strong>较长的体式停留</strong>。</span><span class="en">Iyengar yoga was developed by B.K.S. Iyengar (1918–2014) in Pune, India, and is one of the most widely practised yoga methods in the world. It is known for <strong>precise alignment</strong>, <strong>the use of props</strong>, <strong>carefully sequenced classes</strong> and <strong>holding poses for longer</strong>.</span></p>
       <p><span class="zh">因为有辅具帮助，不同年龄、不同身体条件的人都能练。辅具需要固定放在一个地方，所以老师的课都在固定的教室上。</span><span class="en">Because props adapt each pose, people of every age and body can practise. The props need a permanent home, which is why classes are held in set locations.</span></p>
   </div></div></section>
-  <section class="sec" style="padding-top:0" aria-labelledby="h-iy">
+  <section class="asana-sec"><div class="wrap"><ul class="asana">
+    <li style="--r:0.75"><img src="assets/pose-tree.jpg" alt="Ting Ting in tree pose with arms raised" width="900" height="1200" loading="lazy"><b><span class="zh">树式</span><span class="en">Tree pose</span></b><i>Vrksasana</i></li>
+    <li style="--r:1.3333333333333333"><img src="assets/pose-warrior.jpg" alt="Ting Ting in warrior two with arms wide" width="1600" height="1200" loading="lazy"><b><span class="zh">战士二式</span><span class="en">Warrior II</span></b><i>Virabhadrasana II</i></li>
+    <li style="--r:0.75"><img src="assets/pose-headstand.jpg" alt="Ting Ting in headstand on a folded blanket" width="900" height="1200" loading="lazy"><b><span class="zh">头倒立</span><span class="en">Headstand</span></b><i>Sirsasana</i></li>
+  </ul></div></section>
+  <section class="sec" aria-labelledby="h-iy">
     <div class="wrap split text-split">
       <div class="rv">
         <h2 id="h-iy"><span class="zh">艾扬格瑜伽，<br>有什么不一样</span><span class="en">What makes Iyengar different</span></h2>
@@ -1128,6 +1153,7 @@ a.post.post-row:hover{transform:none;box-shadow:none}
           <li class="now"><b><span class="zh">现在</span><span class="en">Now</span></b><span class="zh">在 New Lynn 教团体课和私教课，持续受训</span><span class="en">Group and private classes in New Lynn, still training</span></li>
         </ol>
       </div>
+      <img class="side-photo" src="assets/pose-laugh.jpg" alt="Ting Ting laughing between poses" width="960" height="1200" loading="lazy">
     </aside>
   </div></section>
 
@@ -1237,6 +1263,7 @@ a.post.post-row:hover{transform:none;box-shadow:none}
           <li><div><h3><span class="zh">提前 10 分钟到，上完课再付款</span><span class="en">Arrive 10 minutes early, pay after class</span></h3><p><span class="zh">老师会先认识你，帮你准备好辅具。</span><span class="en">Ting Ting will meet you and set up your props.</span></p></div></li>
         </ol>
       </div>
+      <img class="first-photo" src="assets/pose-smile.jpg" alt="Ting Ting smiling in tree pose" width="900" height="1200" loading="lazy">
     </div>
   </section>
 
