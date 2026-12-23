@@ -855,11 +855,7 @@ a.post.post-row:hover{transform:none;box-shadow:none}
 }
 
 /* December photo set */
-.asana{list-style:none;margin:0;padding:0;display:flex;gap:24px}
-.asana li{flex:var(--r) 1 0;min-width:0}
-.asana img,.side-photo,.first-photo{display:block;width:100%;height:auto;object-fit:cover;filter:saturate(.88) sepia(.05)}
-.asana b{display:block;margin-top:18px;font-family:var(--disp);font-weight:400;font-size:24px;line-height:1.3}
-.asana i{display:block;margin-top:2px;font-size:14px;color:var(--ink-3)}
+.side-photo,.first-photo{display:block;width:100%;height:auto;object-fit:cover;filter:saturate(.88) sepia(.05)}
 .side-photo{margin-top:48px}
 .first-one{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,4fr);gap:96px;align-items:end}
 @media (max-width:900px){
@@ -867,12 +863,13 @@ a.post.post-row:hover{transform:none;box-shadow:none}
   .first-photo,.side-photo{max-width:420px}
 }
 @media (max-width:620px){
-  .asana{gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;margin:0 -20px;padding:0 20px;scroll-padding:0 20px;scrollbar-width:none}
-  .asana::-webkit-scrollbar{display:none}
-  .asana li{flex:0 0 auto;scroll-snap-align:start}
-  .asana img{height:235px;width:auto;max-width:none}
   .first-photo,.side-photo{max-width:none}
 }
+
+.iy-intro{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,4fr);gap:96px;align-items:center}
+.iy-intro img{display:block;width:100%;height:auto;filter:saturate(.88) sepia(.05)}
+@media (max-width:900px){.iy-intro{grid-template-columns:1fr;gap:36px}.iy-intro img{max-width:420px}}
+@media (max-width:620px){.iy-intro img{max-width:none}}
 
 </style>
 </head>
@@ -947,7 +944,7 @@ a.post.post-row:hover{transform:none;box-shadow:none}
       <ol class="poses">
         <li class="rv"><figure class="sq"><img src="assets/pose-block.jpg?v=2" alt="Ting Ting balancing on one leg with a hand on a cork block" loading="lazy"></figure><b><span class="zh">瑜伽砖</span><span class="tc">瑜珈磚</span><span class="en">Block</span></b><span class="pz-prop"><span class="zh">把地面垫高，手不用勉强够到地。</span><span class="tc">把地面墊高，手不用勉強夠到地。</span><span class="en">Brings the floor up to your hand, so there is no straining.</span></span></li>
         <li class="rv"><figure class="sq"><img src="assets/pose-bolster.jpg" alt="Ting Ting lying back with her hips on a bolster and legs raised" loading="lazy"></figure><b><span class="zh">抱枕</span><span class="tc">抱枕</span><span class="en">Bolster</span></b><span class="pz-prop"><span class="zh">托住骨盆，抬腿时更省力。</span><span class="tc">托住骨盆，抬腿時更省力。</span><span class="en">Supports the hips, so lifting the legs takes less effort.</span></span></li>
-        <li class="rv"><figure class="sq"><img src="assets/pose-wall.jpg" alt="Ting Ting in triangle pose with her back foot braced at the wall" loading="lazy"></figure><b><span class="zh">墙面</span><span class="tc">牆面</span><span class="en">Wall</span></b><span class="pz-prop"><span class="zh">后脚有墙托住，站得更稳。</span><span class="tc">後腳有牆托住，站得更穩。</span><span class="en">Braces the back foot, so you stand steadier.</span></span></li>
+        <li class="rv"><figure class="sq"><img src="assets/pose-wall.jpg" alt="Ting Ting practising with her back foot against the wall" loading="lazy"></figure><b><span class="zh">墙面</span><span class="tc">牆面</span><span class="en">Wall</span></b><span class="pz-prop"><span class="zh">后脚有墙托住，站得更稳。</span><span class="tc">後腳有牆托住，站得更穩。</span><span class="en">Braces the back foot, so you stand steadier.</span></span></li>
       </ol>
     </div>
   </section>
@@ -996,17 +993,14 @@ a.post.post-row:hover{transform:none;box-shadow:none}
     <h1><span class="zh">艾扬格瑜伽</span><span class="tc">艾揚格瑜珈</span><span class="en">Iyengar yoga</span></h1>
     <p class="lede"><span class="zh">精准、辅具、编排、停留，适合每一种身体。</span><span class="tc">精準、輔具、編排、停留，適合每一種身體。</span><span class="en">Precision, props, sequence and timing, for every body.</span></p>
   </div></div>
-  <section class="sec"><div class="wrap"><div class="prose iy-what">
+  <section class="sec"><div class="wrap iy-intro"><div class="prose iy-what">
       <h2><span class="zh">什么是艾扬格瑜伽</span><span class="tc">什麼是艾揚格瑜珈</span><span class="en">What is Iyengar yoga?</span></h2>
       <p><span class="zh">艾扬格瑜伽由印度瑜伽大师 B.K.S. 艾扬格（1918–2014）在浦那创立，是世界上练习最广的瑜伽体系之一。它的特点是<strong>精准的身体排列</strong>、<strong>辅具的使用</strong>、<strong>有顺序的课程编排</strong>和<strong>较长的体式停留</strong>。</span><span class="tc">艾揚格瑜珈由印度瑜珈大師 B.K.S. 艾揚格（1918–2014）在浦那創立，是世界上練習最廣的瑜珈體系之一。它的特點是<strong>精準的身體排列</strong>、<strong>輔具的使用</strong>、<strong>有順序的課程編排</strong>和<strong>較長的體式停留</strong>。</span><span class="en">Iyengar yoga was developed by B.K.S. Iyengar (1918–2014) in Pune, India, and is one of the most widely practised yoga methods in the world. It is known for <strong>precise alignment</strong>, <strong>the use of props</strong>, <strong>carefully sequenced classes</strong> and <strong>holding poses for longer</strong>.</span></p>
       <p><span class="zh">因为有辅具帮助，不同年龄、不同身体条件的人都能练。辅具需要固定放在一个地方，所以老师的课都在固定的教室上。</span><span class="tc">因為有輔具幫助，不同年齡、不同身體條件的人都能練。輔具需要固定放在一個地方，所以老師的課都在固定的教室上。</span><span class="en">Because props adapt each pose, people of every age and body can practise. The props need a permanent home, which is why classes are held in set locations.</span></p>
-  </div></div></section>
-  <section class="asana-sec"><div class="wrap"><ul class="asana">
-    <li style="--r:1.3333333333333333"><img src="assets/pose-warrior.jpg" alt="Ting Ting in warrior two with arms wide" width="1600" height="1200" loading="lazy"><b><span class="zh">战士二式</span><span class="tc">戰士二式</span><span class="en">Warrior II</span></b><i>Virabhadrasana II</i></li>
-    <li style="--r:0.75"><img src="assets/pose-headstand.jpg" alt="Ting Ting in headstand on a folded blanket" width="900" height="1200" loading="lazy"><b><span class="zh">头倒立</span><span class="tc">頭倒立</span><span class="en">Headstand</span></b><i>Sirsasana</i></li>
-    <li style="--r:1.4258333333333333"><img src="assets/pose-warrior3.jpg" alt="Ting Ting balancing in warrior three" width="1711" height="1200" loading="lazy"><b><span class="zh">战士三式</span><span class="tc">戰士三式</span><span class="en">Warrior III</span></b><i>Virabhadrasana III</i></li>
-  </ul></div></section>
-  <section class="sec" aria-labelledby="h-iy">
+  </div>
+    <img src="assets/detail-blocks.jpg" alt="A hand resting on a cork yoga block, sunlight across the mat" width="960" height="1200" loading="lazy">
+  </div></section>
+  <section class="sec" style="padding-top:0" aria-labelledby="h-iy">
     <div class="wrap split text-split">
       <div class="rv">
         <h2 id="h-iy"><span class="zh">艾扬格瑜伽，<br>有什么不一样</span><span class="tc">艾揚格瑜珈，<br>有什麼不一樣</span><span class="en">What makes Iyengar different</span></h2>
@@ -1032,8 +1026,8 @@ a.post.post-row:hover{transform:none;box-shadow:none}
   </div></div>
   <section class="tall-sec"><div class="wrap"><ul class="tall">
     <li><img src="assets/cam-aware.jpg?v=2" alt="Ting Ting looking down in class" width="880" height="1100"><b><span class="zh">觉察</span><span class="tc">覺察</span><span class="en">Awareness</span></b></li>
-    <li><img src="assets/pose-sideangle.jpg?v=2" alt="Ting Ting looking up in a revolved side angle" width="960" height="1200"><b><span class="zh">精准</span><span class="tc">精準</span><span class="en">Precision</span></b></li>
-    <li><img src="assets/pose-backbend.jpg" alt="Ting Ting in an upward bow backbend" width="960" height="1200"><b><span class="zh">韧性</span><span class="tc">韌性</span><span class="en">Resilience</span></b></li>
+    <li><img src="assets/pose-sideangle.jpg?v=2" alt="Ting Ting looking up as she practises" width="960" height="1200"><b><span class="zh">精准</span><span class="tc">精準</span><span class="en">Precision</span></b></li>
+    <li><img src="assets/pose-backbend.jpg" alt="Ting Ting practising on her mat with a bolster beside her" width="960" height="1200"><b><span class="zh">韧性</span><span class="tc">韌性</span><span class="en">Resilience</span></b></li>
   </ul></div></section>
   <section class="sec"><div class="wrap about-grid">
     <div class="prose">
@@ -1153,7 +1147,7 @@ a.post.post-row:hover{transform:none;box-shadow:none}
           <li class="now"><b><span class="zh">现在</span><span class="tc">現在</span><span class="en">Now</span></b><span class="zh">在 New Lynn 教团体课和私教课，持续受训</span><span class="tc">在 New Lynn 教團體課和私教課，持續受訓</span><span class="en">Group and private classes in New Lynn, still training</span></li>
         </ol>
       </div>
-      <img class="side-photo" src="assets/pose-halfmoon.jpg" alt="Ting Ting in half moon pose with one hand on a block" width="1428" height="1200" loading="lazy">
+      <img class="side-photo" src="assets/pose-halfmoon.jpg" alt="Ting Ting practising by the wall with one hand on a block" width="1428" height="1200" loading="lazy">
     </aside>
   </div></section>
 
@@ -1263,7 +1257,7 @@ a.post.post-row:hover{transform:none;box-shadow:none}
           <li><div><h3><span class="zh">提前 10 分钟到，上完课再付款</span><span class="tc">提前 10 分鐘到，上完課再付款</span><span class="en">Arrive 10 minutes early, pay after class</span></h3><p><span class="zh">老师会先认识你，帮你准备好辅具。</span><span class="tc">老師會先認識你，幫你準備好輔具。</span><span class="en">Ting Ting will meet you and set up your props.</span></p></div></li>
         </ol>
       </div>
-      <img class="first-photo" src="assets/pose-smile.jpg" alt="Ting Ting smiling in tree pose" width="900" height="1200" loading="lazy">
+      <img class="first-photo" src="assets/pose-smile.jpg" alt="Ting Ting smiling as she practises" width="900" height="1200" loading="lazy">
     </div>
   </section>
 
