@@ -4,7 +4,7 @@ const fix=s=>s.replace(/臺/g,'台').replace(/郵箱/g,'信箱').replace(/回復
 const tc=s=>fix(cv(s));
 let h=fs.readFileSync('src.html','utf8');
 const pairs=[];
-h=h.replace(/<span class="zh">((?:(?!<span|<\/span>)[\s\S])*?)<\/span>/g,(m,x)=>{const t=tc(x);pairs.push([x,t]);return m+'<span class="tc">'+t+'</span>'});
+h=h.replace(/<span class="zh">((?:(?!<span|<\/span>)[\s\S])*?)<\/span>/g,(m,x)=>{let t=tc(x);if(/^“(最初吸引我|我的教学或许)/.test(x))t=t.replace(/瑜珈/g,'瑜伽');/* Ting Ting's own words: keep her spelling */pairs.push([x,t]);return m+'<span class="tc">'+t+'</span>'});
 h=h.replace(/data-title-zh="([^"]*)"/g,(m,x)=>m+' data-title-tc="'+tc(x)+'"');
 h=h.replace(/<title>([^<]*)<\/title>/,(m,x)=>'<title>'+tc(x)+'</title>');
 // sanity: any zh span left unconverted (nested spans)?

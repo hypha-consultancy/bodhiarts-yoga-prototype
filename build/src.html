@@ -879,6 +879,35 @@ a.post.post-row:hover{transform:none;box-shadow:none}
   .iy-collage .ic-arm{height:100%;min-height:0;object-position:20% 50%}
 }
 
+.stand-sec{text-align:center}
+.stand{max-width:900px}
+.stand .kicker{max-width:none;margin-bottom:22px}
+.stand h2{font-size:clamp(30px,4.4vw,58px);line-height:1.4;margin:0 auto 40px;max-width:none}
+.stand-acts{display:flex;justify-content:center;flex-wrap:wrap;gap:14px}
+.stand-acts button{font:inherit;font-size:16px;letter-spacing:.06em;color:var(--ink);background:none;border:1px solid var(--ink-3);border-radius:0;min-height:50px;min-width:132px;padding:10px 24px;cursor:pointer;transition:background .3s,color .3s,border-color .3s}
+.stand-acts button:hover{border-color:var(--ink)}
+.stand-acts button[aria-pressed="true"]{background:var(--ink);border-color:var(--ink);color:var(--bg)}
+.stand-re{min-height:172px;padding-top:36px}
+.stand-re p{font-family:var(--disp);font-size:clamp(20px,2vw,26px);line-height:1.7;max-width:none;margin:0 auto 8px;color:var(--ink)}
+.stand-re p.sm{font-family:inherit;font-size:16.5px;color:var(--ink-2);margin-bottom:20px}
+@media (prefers-reduced-motion:no-preference){.stand-re>div:not([hidden]){animation:st-in .7s both}.stand-re>[data-r="0"]{animation-delay:.35s!important}@keyframes st-in{from{opacity:0;transform:translateY(10px)}}}
+.teacher-sec h2.ask{font-family:var(--disp);font-size:clamp(28px,3.3vw,46px);line-height:1.4;margin-bottom:26px}
+.own{margin:0;padding:0;border:0}
+.own p{font-size:17px;line-height:1.95;color:rgba(237,230,218,.86);margin:0;max-width:none}
+.asks{list-style:none;margin:28px 0 0;padding:0;border-top:1px solid var(--ink)}
+.asks a{display:flex;justify-content:space-between;align-items:center;gap:32px;padding:30px 4px;border-bottom:1px solid var(--line);color:var(--ink);text-decoration:none;font-family:var(--disp);font-size:clamp(20px,2.3vw,32px);line-height:1.5;transition:padding .45s,color .3s}
+.asks svg,.next svg{flex:none;width:26px;height:26px;color:var(--accent);transition:transform .45s}
+.asks a:hover{padding-left:20px;color:var(--accent)}
+.asks a:hover svg,.next a:hover svg{transform:translateX(8px)}
+.say{margin:0 auto;padding:0;border:0;max-width:900px;text-align:center}
+.say p{text-wrap:balance;font-family:var(--disp);font-size:clamp(23px,2.7vw,38px);line-height:1.75;color:var(--ink);max-width:none;margin:0 0 24px}
+.say footer{font-size:13px;letter-spacing:.18em;color:var(--ink-3);background:none;padding:0;border:0}
+.next a{display:block;background:var(--card);color:var(--ink);text-decoration:none;padding:64px 0}
+.next .wrap{display:grid;grid-template-columns:1fr auto;align-items:center;gap:6px 32px}
+.next .kicker{grid-column:1/-1}
+.next .nq{text-wrap:balance;font-family:var(--disp);font-size:clamp(23px,3vw,42px);line-height:1.45}
+@media (max-width:620px){.stand-acts{gap:10px}.stand-acts button{min-width:0;flex:1 1 28%;padding:10px 8px;font-size:15px}.asks a{padding:22px 0;gap:18px}.next a{padding:44px 0}.stand-re{min-height:210px}}
+
 </style>
 </head>
 <body>
@@ -935,16 +964,44 @@ a.post.post-row:hover{transform:none;box-shadow:none}
     </div></div>
   </section>
 
-  <section class="sec" aria-label="Introduction">
-    <div class="wrap statement rv"><svg class="st-mark" width="40" height="54" viewBox="8 0 104 140" fill="none" stroke="currentColor" stroke-width="4.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M60 4 C59 21 53 32 42 42 C26 56 13 70 13 90 C13 106 25 116 40 116 C56 116 72 109 87 96"/><path d="M60 4 C61 21 67 32 78 42 C94 56 107 70 107 90 C107 106 95 116 80 116 C64 116 48 109 33 96"/><path d="M60 80 L60 98"/><path d="M37 61 C42 71 51 78 60 80 C69 78 78 71 83 61"/><path d="M60 114 L60 136"/><circle cx="60" cy="59" r="8.2" fill="currentColor" stroke="none"/></svg>
-      <p class="big"><span class="zh">艾扬格瑜伽不追求快，也不靠高温。它把每一个体式做准、做稳，再借助瑜伽砖、带子和椅子，让每一种身体都能安全地练下去。</span><span class="en">Iyengar yoga is not fast and not heated. It makes every pose precise and steady, and uses blocks, belts and chairs so every body can practise safely.</span></p>
-      <p class="sig"><span class="zh">Ting Ting 老师 · New Lynn, Auckland</span><span class="en">Ting Ting · New Lynn, Auckland</span></p>
+  <section class="sec stand-sec" aria-labelledby="h-stand">
+    <div class="wrap stand rv">
+      <p class="kicker"><span class="zh">现在，站起来试试</span><span class="en">Stand up for a moment</span></p>
+      <h2 id="h-stand"><span class="zh">你的重量，<br>落在脚跟，还是脚掌？</span><span class="en">Is your weight in your heels,<br>or the balls of your feet?</span></h2>
+      <div class="stand-acts" role="group" aria-labelledby="h-stand">
+        <button type="button" data-a="1"><span class="zh">脚跟</span><span class="en">Heels</span></button>
+        <button type="button" data-a="1"><span class="zh">脚掌</span><span class="en">Balls of the feet</span></button>
+        <button type="button" data-a="2"><span class="zh">说不清</span><span class="en">Not sure</span></button>
+      </div>
+      <div class="stand-re" aria-live="polite">
+        <div data-r="1" hidden><p><span class="zh">你刚刚做的，就是觉察。</span><span class="en">What you just did is awareness.</span></p></div>
+        <div data-r="2" hidden><p><span class="zh">说不清也没关系，平时很少有人这样问你。</span><span class="en">That is fine. It is not something we are often asked.</span></p></div>
+        <div data-r="0" hidden><p class="sm"><span class="zh">艾扬格瑜伽就从这里开始：先看清自己怎么站，再学怎么站稳。</span><span class="en">Iyengar yoga starts here: notice how you stand, then learn to stand well.</span></p><a class="link-arrow" href="#/iyengar"><span class="zh">接下来会学什么</span><span class="en">See what comes next</span><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></a></div>
+      </div>
     </div>
   </section>
 
 
   <figure class="wide-photo"><img src="assets/cam-band.jpg" alt="A class practising with arms stretched wide by the windows" loading="lazy"></figure>
 
+
+  <section class="sec teacher-sec" aria-labelledby="h-teacher">
+    <div class="wrap split">
+      <figure class="media port rv" style="margin:0"><img src="assets/cam-teacher.jpg" alt="Ting Ting smiling as she walks through class" loading="lazy"></figure>
+      <div class="rv">
+        <p class="kicker"><span class="zh">你的老师 · Ting Ting</span><span class="en">Your teacher · Ting Ting</span></p>
+        <h2 id="h-teacher" class="ask"><span class="zh">一位打击乐演奏者，<br>为什么走进瑜伽教室？</span><span class="en">What brings a percussionist to a yoga mat?</span></h2>
+        <blockquote class="own"><p><span class="zh">“最初吸引我练习瑜伽的，是它让我更深入地感受身体与神经系统之间的连结，帮助我在舞台演出时保持内心的平静，同时也舒缓了长期困扰我的荐髂关节疼痛。”</span><span class="en">“I was initially drawn to yoga for its ability to deepen my awareness of the relationship between my body and nervous system, calm my mind during stage performances, and alleviate sacroiliac joint pain.”</span></p></blockquote>
+        <ul class="facts">
+          <li><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="10" cy="10" r="8"/><path d="M6.5 10.5l2.3 2.3 4.7-5"/></svg><span><span class="zh">认证艾扬格瑜伽老师</span><span class="en">Certified Iyengar Yoga Teacher</span></span></li>
+          <li><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="10" cy="10" r="8"/><path d="M6.5 10.5l2.3 2.3 4.7-5"/></svg><span><span class="zh">中文、英文授课</span><span class="en">Teaches in Mandarin and English</span></span></li>
+          <li><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="10" cy="10" r="8"/><path d="M6.5 10.5l2.3 2.3 4.7-5"/></svg><span><span class="zh">小班教学，自己也持续受训</span><span class="en">Small classes, and still training herself</span></span></li>
+        </ul>
+        <img class="cert" src="assets/cert-mark.png" alt="Certified Iyengar Yoga Teacher" width="190" height="118" loading="lazy">
+        <a class="btn-solid" href="#/about"><span class="zh">读她的故事</span><span class="en">Read her story</span></a>
+      </div>
+    </div>
+  </section>
 
   <section class="sec" style="background:var(--card)" aria-labelledby="h-cls">
     <div class="wrap">
@@ -959,23 +1016,15 @@ a.post.post-row:hover{transform:none;box-shadow:none}
     </div>
   </section>
 
-  <section class="sec teacher-sec" aria-labelledby="h-teacher">
-    <div class="wrap split">
-      <figure class="media port rv" style="margin:0"><img src="assets/cam-teacher.jpg" alt="Ting Ting smiling as she walks through class" loading="lazy"></figure>
-      <div class="rv">
-        <p class="kicker"><span class="zh">你的老师</span><span class="en">Your teacher</span></p>
-        <h2 id="h-teacher">Ting Ting</h2>
-        <p class="lede" style="margin-top:24px"><span class="zh">来自台湾，2006 年起定居新西兰。一次骶髂关节受伤让她在 2014 年认识了艾扬格瑜伽，从此决定把生活投入瑜伽和教学。</span><span class="en">Originally from Taiwan, in New Zealand since 2006. A sacroiliac injury led her to Iyengar yoga in 2014, and she has dedicated her life to yoga and teaching since.</span></p>
-        <ul class="facts">
-          <li><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="10" cy="10" r="8"/><path d="M6.5 10.5l2.3 2.3 4.7-5"/></svg><span><span class="zh">认证艾扬格瑜伽老师</span><span class="en">Certified Iyengar Yoga Teacher</span></span></li>
-          <li><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="10" cy="10" r="8"/><path d="M6.5 10.5l2.3 2.3 4.7-5"/></svg><span><span class="zh">中文、英文授课</span><span class="en">Teaches in Mandarin and English</span></span></li>
-          <li><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="10" cy="10" r="8"/><path d="M6.5 10.5l2.3 2.3 4.7-5"/></svg><span><span class="zh">小班教学，自己也持续受训</span><span class="en">Small classes, and still training herself</span></span></li>
-        </ul>
-        <img class="cert" src="assets/cert-mark.png" alt="Certified Iyengar Yoga Teacher" width="190" height="118" loading="lazy">
-        <a class="btn-solid" href="#/about"><span class="zh">认识老师</span><span class="en">Meet Ting Ting</span></a>
-      </div>
-    </div>
-  </section>
+  <section class="sec more-sec" aria-labelledby="h-more"><div class="wrap">
+    <p class="kicker" id="h-more"><span class="zh">还想知道</span><span class="en">Still curious</span></p>
+    <ul class="asks">
+      <li class="rv"><a href="#/iyengar"><span><span class="zh">为什么一堂瑜伽课，要用到砖、带子和椅子？</span><span class="en">Why does a yoga class need blocks, belts and chairs?</span></span><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></a></li>
+      <li class="rv"><a href="#/about"><span><span class="zh">她说自己的教学“或许有些严谨”，为什么？</span><span class="en">She says her approach “may be firm at times”. Why?</span></span><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></a></li>
+      <li class="rv"><a href="#/lineage"><span><span class="zh">她的老师，又是跟谁学的？</span><span class="en">Who taught her teachers?</span></span><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></a></li>
+      <li class="rv"><a href="#/blog/water"><span><span class="zh">为什么说，我们像一个个会行走的水袋？</span><span class="en">Why are we like walking bags of water?</span></span><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></a></li>
+    </ul>
+  </div></section>
 
 
 
@@ -1017,6 +1066,7 @@ a.post.post-row:hover{transform:none;box-shadow:none}
       </div>
     </div>
   </section>
+  <section class="next"><a href="#/about"><div class="wrap"><span class="kicker"><span class="zh">接着看</span><span class="en">Next</span></span><span class="nq"><span class="zh">谁来教你？一位打击乐演奏者。</span><span class="en">Who will teach you? A percussionist.</span></span><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></div></a></section>
 </section>
 
 <!-- ============ ABOUT ============ -->
@@ -1030,7 +1080,8 @@ a.post.post-row:hover{transform:none;box-shadow:none}
     <li><img src="assets/pose-sideangle.jpg?v=2" alt="Ting Ting looking up as she practises" width="960" height="1200"><b><span class="zh">精准</span><span class="en">Precision</span></b></li>
     <li><img src="assets/pose-backbend.jpg" alt="Ting Ting practising on her mat with a bolster beside her" width="960" height="1200"><b><span class="zh">韧性</span><span class="en">Resilience</span></b></li>
   </ul></div></section>
-  <section class="sec"><div class="wrap about-grid">
+  <section class="sec say-sec"><div class="wrap"><blockquote class="say rv"><p><span class="zh">“我的教学或许有些严谨，但这份严谨源自于关怀，以及对每一位练习者成长潜能的信任。”</span><span class="en">“While my approach may be firm at times, it is guided by care and a genuine belief in each individual’s potential for growth.”</span></p><footer>Ting Ting</footer></blockquote></div></section>
+  <section class="sec" style="padding-top:0"><div class="wrap about-grid">
     <div class="prose">
       <div class="tc lang-block">
       <h2>我的瑜伽旅程、練習與初心</h2>
@@ -1152,7 +1203,7 @@ a.post.post-row:hover{transform:none;box-shadow:none}
     </aside>
   </div></section>
 
-  <section class="sec" style="padding-top:0"><div class="wrap"><a class="link-arrow" href="#/lineage"><span class="zh">Ting Ting 的老师与师承</span><span class="en">Ting Ting's teachers and lineage</span><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8h10M9 4l4 4-4 4"/></svg></a></div></section>
+  <section class="next"><a href="#/lineage"><div class="wrap"><span class="kicker"><span class="zh">接着看</span><span class="en">Next</span></span><span class="nq"><span class="zh">她的老师，又是跟谁学的？</span><span class="en">Who taught her teachers?</span></span><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></div></a></section>
 </section>
 
 <!-- ============ LINEAGE ============ -->
@@ -1200,6 +1251,7 @@ a.post.post-row:hover{transform:none;box-shadow:none}
       </article>
     </div>
   </div></section>
+  <section class="next"><a href="#/classes"><div class="wrap"><span class="kicker"><span class="zh">接着看</span><span class="en">Next</span></span><span class="nq"><span class="zh">想亲自站上垫子试一次？</span><span class="en">Ready to step onto the mat yourself?</span></span><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></div></a></section>
 </section>
 
 <!-- ============ CLASSES ============ -->
@@ -1769,6 +1821,7 @@ a.post.post-row:hover{transform:none;box-shadow:none}
       <p class="small" style="margin-top:40px"><a class="link-arrow" href="#/blog"><span class="zh">回到文章列表</span><span class="en">Back to the blog</span></a></p>
     </article>
   </div></section>
+  <section class="next"><a href="#/iyengar"><div class="wrap"><span class="kicker"><span class="zh">接着看</span><span class="en">Next</span></span><span class="nq"><span class="zh">艾扬格瑜伽，到底有什么不一样？</span><span class="en">So what makes Iyengar yoga different?</span></span><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></div></a></section>
 </section>
 
 <!-- ============ BOOK ============ -->
@@ -1885,6 +1938,10 @@ a.post.post-row:hover{transform:none;box-shadow:none}
   }
   function title(){var p=document.querySelector(".page.on");if(p)document.title=p.getAttribute("data-title-"+L())||p.getAttribute("data-title-zh")}
   window.addEventListener("hashchange",route);
+  document.querySelectorAll(".stand-acts button").forEach(function(b,_,all){b.setAttribute("aria-pressed","false");b.addEventListener("click",function(){
+    all.forEach(function(x){x.setAttribute("aria-pressed",String(x===b))});
+    document.querySelectorAll(".stand-re [data-r]").forEach(function(d){var r=d.getAttribute("data-r");d.hidden=r!=="0"&&r!==b.getAttribute("data-a")});
+  })});
   function solid(){var t=document.querySelector(".top");var over=document.querySelector(".page.on .hero,.page.on .banner");t.classList.add("solid");t.classList.toggle("scrolled",scrollY>40);var pr=document.querySelector(".proto");t.style.top=Math.max(0,(pr?pr.offsetHeight:0)-Math.max(0,scrollY))+"px";if(t.classList.contains("open")&&Math.abs(scrollY-menuY)>24)closeMenu()}
   var menuY=0;
   function closeMenu(){document.querySelector(".top").classList.remove("open");document.querySelector(".menu-btn").setAttribute("aria-expanded","false")}
