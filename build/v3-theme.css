@@ -379,13 +379,9 @@ a.post.post-row:hover{transform:none;box-shadow:none}
 }
 
 /* December photo set */
-.side-photo{display:block;width:100%;height:auto;object-fit:cover;filter:saturate(.88) sepia(.05)}
-.side-photo{margin-top:48px}
 @media (max-width:900px){
-  .side-photo{max-width:420px}
 }
 @media (max-width:620px){
-  .side-photo{max-width:none}
 }
 
 .iy-collage{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:32px}
@@ -439,3 +435,15 @@ a.post.post-row:hover{transform:none;box-shadow:none}
   .banner.photo.about-top::after{display:none}
   .banner.photo.about-top .wrap{padding-top:calc(min(78vw,520px) + 32px)}
 }
+
+.chap{border-top:1px solid var(--line)}
+.chap:last-of-type{border-bottom:1px solid var(--line)}
+.chap summary{display:flex;justify-content:space-between;align-items:center;gap:24px;cursor:pointer;list-style:none;padding:26px 0}
+.chap summary::-webkit-details-marker{display:none}
+.chap summary h2,.prose .chap summary h2{margin:0;padding:0;border:0;font-size:clamp(21px,2vw,28px);line-height:1.4;transition:color .3s}
+.chap summary:hover h2{color:var(--accent)}
+.chap summary::after{content:"";flex:none;width:17px;height:17px;background:linear-gradient(var(--accent),var(--accent)) center/100% 1.4px no-repeat,linear-gradient(var(--accent),var(--accent)) center/1.4px 100% no-repeat;transition:transform .35s}
+.chap[open] summary::after{transform:rotate(45deg)}
+.chap-b{padding:0 0 30px}
+.chap-b>p:last-child{margin-bottom:0}
+@media (max-width:620px){.chap summary{padding:21px 0}}
