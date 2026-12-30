@@ -546,7 +546,6 @@ h3{font-size:24px}
 .text-split{align-items:start}
 .principles{border-top-color:var(--ink)}
 .principles b,:root[lang="zh-Hant"] .principles b{font-family:var(--disp);font-weight:500;font-size:24px}
-.first-one>div{max-width:820px}
 .steps li::before{font-family:"Cormorant Garamond",serif;font-style:italic;font-weight:500;font-size:28px;color:var(--accent);line-height:1.1}
 .steps h3{font-family:var(--font);font-weight:500;font-size:17px;letter-spacing:0}
 
@@ -768,16 +767,7 @@ a.post.post-row:hover{transform:none;box-shadow:none}
 @media (max-width:900px){.banner.photo{min-height:440px}}
 
 /* About header: bodhi leaves, red to green */
-.banner.leafy{background:var(--ink);border-bottom:0;min-height:min(62vh,540px)}
-.banner.leafy .leaves{position:absolute;right:max(24px,calc(50vw - 720px));top:calc(50% + 36px);transform:translateY(-50%);width:min(46vw,600px);height:auto}
-.banner.leafy .wrap{position:relative}
-.banner.leafy h1,:root[lang="zh-Hant"] .banner.leafy h1{color:#fff}
-.banner.leafy .lede{color:rgba(255,255,255,.85)}
-@media (min-width:901px){.banner.leafy h1{font-size:clamp(38px,4.4vw,64px)}}
 @media (max-width:900px){
-  .banner.leafy{min-height:0}
-  .banner.leafy .leaves{top:84px;right:auto;left:50%;transform:translateX(-50%);width:min(88vw,440px)}
-  .banner.leafy .wrap{padding-top:calc(min(88vw,440px)*.656 + 112px)}
 }
 
 /* About: tall photos */
@@ -855,15 +845,13 @@ a.post.post-row:hover{transform:none;box-shadow:none}
 }
 
 /* December photo set */
-.side-photo,.first-photo{display:block;width:100%;height:auto;object-fit:cover;filter:saturate(.88) sepia(.05)}
+.side-photo{display:block;width:100%;height:auto;object-fit:cover;filter:saturate(.88) sepia(.05)}
 .side-photo{margin-top:48px}
-.first-one{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,4fr);gap:96px;align-items:end}
 @media (max-width:900px){
-  .first-one{grid-template-columns:1fr;gap:40px}
-  .first-photo,.side-photo{max-width:420px}
+  .side-photo{max-width:420px}
 }
 @media (max-width:620px){
-  .first-photo,.side-photo{max-width:none}
+  .side-photo{max-width:none}
 }
 
 .iy-collage{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:32px}
@@ -907,6 +895,16 @@ a.post.post-row:hover{transform:none;box-shadow:none}
 .next .kicker{grid-column:1/-1}
 .next .nq{text-wrap:balance;font-family:var(--disp);font-size:clamp(23px,3vw,42px);line-height:1.45}
 @media (max-width:620px){.stand-acts{gap:10px}.stand-acts button{min-width:0;flex:1 1 28%;padding:10px 8px;font-size:15px}.asks a{padding:22px 0;gap:18px}.next a{padding:44px 0}.stand-re{min-height:210px}}
+
+.about-top>img{object-position:50% 30%}
+.about-top h1 br{display:block}
+@media (min-width:901px){.banner.photo.about-top .wrap{max-width:none;padding-left:5vw}.banner.photo.about-top h1,:root[lang="zh-Hant"] .banner.photo.about-top h1{font-size:clamp(34px,4vw,64px);line-height:1.25}.about-top .lede{max-width:27vw}}
+@media (max-width:900px){
+  .banner.photo.about-top{min-height:0}
+  .banner.photo.about-top>img{height:min(78vw,520px);bottom:auto;object-position:50% 40%}
+  .banner.photo.about-top::after{display:none}
+  .banner.photo.about-top .wrap{padding-top:calc(min(78vw,520px) + 32px)}
+}
 
 </style>
 </head>
@@ -1071,8 +1069,8 @@ a.post.post-row:hover{transform:none;box-shadow:none}
 
 <!-- ============ ABOUT ============ -->
 <section class="page" data-page="/about" data-title-zh="关于老师 · 菩提艺术瑜珈 BodhiArts" data-title-tc="關於老師 · 菩提藝術瑜珈 BodhiArts" data-title-en="About Ting Ting · BodhiArts Yoga">
-  <div class="banner leafy"><svg class="leaves" viewBox="0 0 640 420" aria-hidden="true" focusable="false"><defs><linearGradient id="lf1" x1="0" y1="0" x2=".7" y2="1"><stop offset="0" stop-color="#b5603a"/><stop offset="1" stop-color="#8a4022"/></linearGradient><linearGradient id="lf2" x1="0" y1="0" x2=".7" y2="1"><stop offset="0" stop-color="#c08a4c"/><stop offset="1" stop-color="#8c6a38"/></linearGradient><linearGradient id="lf3" x1="0" y1="0" x2=".7" y2="1"><stop offset="0" stop-color="#8a9a6a"/><stop offset="1" stop-color="#56694a"/></linearGradient></defs><g fill="none" stroke="#f3eee5" stroke-linecap="round"><g transform="translate(6 150) rotate(-24 50 70) scale(1.45)"><path d="M50 112 C40 116 30 115 22 108 C11 99 7 86 9 73 C12 56 26 45 38 34 C45 27 49 17 50 5 C51 17 55 27 62 34 C74 45 88 56 91 73 C93 86 89 99 78 108 C70 115 60 116 50 112 Z" fill="url(#lf1)"/><path d="M50 40 Q46 42 36 49M50 40 Q54 42 64 49M50 54 Q40.5 56 25 67M50 54 Q59.5 56 75 67M50 68 Q36 70 16 83M50 68 Q64 70 84 83M50 82 Q35 84 14 96M50 82 Q65 84 86 96M50 95 Q38 97 20 106M50 95 Q62 97 80 106" stroke-width=".7" opacity=".55"/><path d="M50 14 C50.6 60 49.6 100 50 112 C50.4 124 52 134 57 143" stroke-width="1.3" opacity=".85"/></g><g transform="translate(176 92) rotate(-5 50 70) scale(1.9)"><path d="M50 112 C40 116 30 115 22 108 C11 99 7 86 9 73 C12 56 26 45 38 34 C45 27 49 17 50 5 C51 17 55 27 62 34 C74 45 88 56 91 73 C93 86 89 99 78 108 C70 115 60 116 50 112 Z" fill="url(#lf2)"/><path d="M50 40 Q46 42 36 49M50 40 Q54 42 64 49M50 54 Q40.5 56 25 67M50 54 Q59.5 56 75 67M50 68 Q36 70 16 83M50 68 Q64 70 84 83M50 82 Q35 84 14 96M50 82 Q65 84 86 96M50 95 Q38 97 20 106M50 95 Q62 97 80 106" stroke-width=".7" opacity=".55"/><path d="M50 14 C50.6 60 49.6 100 50 112 C50.4 124 52 134 57 143" stroke-width="1.3" opacity=".85"/></g><g transform="translate(392 18) rotate(16 50 70) scale(2.35)"><path d="M50 112 C40 116 30 115 22 108 C11 99 7 86 9 73 C12 56 26 45 38 34 C45 27 49 17 50 5 C51 17 55 27 62 34 C74 45 88 56 91 73 C93 86 89 99 78 108 C70 115 60 116 50 112 Z" fill="url(#lf3)"/><path d="M50 40 Q46 42 36 49M50 40 Q54 42 64 49M50 54 Q40.5 56 25 67M50 54 Q59.5 56 75 67M50 68 Q36 70 16 83M50 68 Q64 70 84 83M50 82 Q35 84 14 96M50 82 Q65 84 86 96M50 95 Q38 97 20 106M50 95 Q62 97 80 106" stroke-width=".7" opacity=".55"/><path d="M50 14 C50.6 60 49.6 100 50 112 C50.4 124 52 134 57 143" stroke-width="1.3" opacity=".85"/></g></g></svg><div class="wrap">
-    <h1><span class="zh">关于 Ting&nbsp;Ting 老师</span><span class="tc">關於 Ting&nbsp;Ting 老師</span><span class="en">About Ting Ting</span></h1>
+  <div class="banner photo light about-top"><img src="assets/cam-about.jpg" alt="Ting Ting looking up at a student in class" width="2600" height="1179"><div class="wrap">
+    <h1><span class="zh">关于<br>Ting&nbsp;Ting 老师</span><span class="tc">關於<br>Ting&nbsp;Ting 老師</span><span class="en">About<br>Ting&nbsp;Ting</span></h1>
     <p class="lede"><span class="zh">认证艾扬格瑜伽老师 · 中英双语教学</span><span class="tc">認證艾揚格瑜珈老師 · 中英雙語教學</span><span class="en">Certified Iyengar Yoga Teacher · Mandarin and English</span></p>
   </div></div>
   <section class="tall-sec"><div class="wrap"><ul class="tall">
@@ -1298,7 +1296,7 @@ a.post.post-row:hover{transform:none;box-shadow:none}
   </div></section>
 
   <section class="sec" id="first" style="padding-top:0" aria-labelledby="h-first">
-    <div class="wrap first-one">
+    <div class="wrap">
       <div class="rv">
         <h2 id="h-first"><span class="zh">第一次来上课</span><span class="tc">第一次來上課</span><span class="en">Your first class</span></h2>
         <p class="lede" style="margin-top:20px"><span class="zh">不需要任何基础，也不需要自己的装备。</span><span class="tc">不需要任何基礎，也不需要自己的裝備。</span><span class="en">No experience or equipment needed.</span></p>
@@ -1310,7 +1308,6 @@ a.post.post-row:hover{transform:none;box-shadow:none}
           <li><div><h3><span class="zh">提前 10 分钟到，上完课再付款</span><span class="tc">提前 10 分鐘到，上完課再付款</span><span class="en">Arrive 10 minutes early, pay after class</span></h3><p><span class="zh">老师会先认识你，帮你准备好辅具。</span><span class="tc">老師會先認識你，幫你準備好輔具。</span><span class="en">Ting Ting will meet you and set up your props.</span></p></div></li>
         </ol>
       </div>
-      <img class="first-photo" src="assets/pose-smile.jpg" alt="Ting Ting smiling as she practises" width="900" height="1200" loading="lazy">
     </div>
   </section>
 
