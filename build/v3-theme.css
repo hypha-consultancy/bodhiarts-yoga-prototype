@@ -445,3 +445,9 @@ a.post.post-row:hover{transform:none;box-shadow:none}
 
 .wide-photo.among img{object-position:22% 15%}
 .tb-photo img,.tb-vanessa img,.iy-collage img{filter:none}
+
+.now-pair{display:flex;gap:24px;padding-bottom:110px}
+.now-pair figure{flex:var(--r) 1 0;margin:0;min-width:0}
+.now-pair img{display:block;width:100%;height:auto}
+.wide-photo.now-band img{object-position:50% 20%;filter:none}
+@media (max-width:760px){.now-pair{flex-direction:column;gap:14px;padding-bottom:64px}.now-pair figure{flex:none}}

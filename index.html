@@ -912,6 +912,12 @@ a.post.post-row:hover{transform:none;box-shadow:none}
 .wide-photo.among img{object-position:22% 15%}
 .tb-photo img,.tb-vanessa img,.iy-collage img{filter:none}
 
+.now-pair{display:flex;gap:24px;padding-bottom:110px}
+.now-pair figure{flex:var(--r) 1 0;margin:0;min-width:0}
+.now-pair img{display:block;width:100%;height:auto}
+.wide-photo.now-band img{object-position:50% 20%;filter:none}
+@media (max-width:760px){.now-pair{flex-direction:column;gap:14px;padding-bottom:64px}.now-pair figure{flex:none}}
+
 </style>
 </head>
 <body>
@@ -1036,7 +1042,7 @@ a.post.post-row:hover{transform:none;box-shadow:none}
 
 <!-- ============ IYENGAR ============ -->
 <section class="page" data-page="/iyengar" data-title-zh="艾扬格瑜伽 · 菩提艺术瑜珈 BodhiArts" data-title-tc="艾揚格瑜珈 · 菩提藝術瑜珈 BodhiArts" data-title-en="Iyengar yoga · BodhiArts Yoga">
-  <div class="banner photo right light"><img src="assets/cam-iyengar.jpg?v=2" alt="Ting Ting turning in a side stretch by the window"><div class="wrap">
+  <div class="banner photo right light"><img src="assets/cam-iyengar.jpg?v=3" alt="Ting Ting turning in a side stretch by the window"><div class="wrap">
     <h1><span class="zh">艾扬格瑜伽</span><span class="tc">艾揚格瑜珈</span><span class="en">Iyengar yoga</span></h1>
     <p class="lede"><span class="zh">精准、辅具、编排、停留，适合每一种身体。</span><span class="tc">精準、輔具、編排、停留，適合每一種身體。</span><span class="en">Precision, props, sequence and timing, for every body.</span></p>
   </div></div>
@@ -1075,12 +1081,12 @@ a.post.post-row:hover{transform:none;box-shadow:none}
 
 <!-- ============ ABOUT ============ -->
 <section class="page" data-page="/about" data-title-zh="关于老师 · 菩提艺术瑜珈 BodhiArts" data-title-tc="關於老師 · 菩提藝術瑜珈 BodhiArts" data-title-en="About Ting Ting · BodhiArts Yoga">
-  <div class="banner photo light about-top"><img src="assets/cam-about.jpg" alt="Ting Ting looking up at a student in class" width="2600" height="1179"><div class="wrap">
+  <div class="banner photo light about-top"><img src="assets/cam-about.jpg?v=2" alt="Ting Ting looking up at a student in class" width="2600" height="1179"><div class="wrap">
     <h1><span class="zh">关于<br>Ting&nbsp;Ting 老师</span><span class="tc">關於<br>Ting&nbsp;Ting 老師</span><span class="en">About<br>Ting&nbsp;Ting</span></h1>
     <p class="lede"><span class="zh">打击乐演奏者<br>音乐教育工作者<br>认证艾扬格瑜伽老师</span><span class="tc">打擊樂演奏者<br>音樂教育工作者<br>認證艾揚格瑜珈老師</span><span class="en">Percussionist<br>Music educator<br>Certified Iyengar Yoga Teacher</span></p>
   </div></div>
   <section class="sec say-sec"><div class="wrap"><blockquote class="say rv"><p><span class="zh">“我的教学或许有些严谨，但这份严谨源自于关怀，以及对每一位练习者成长潜能的信任。”</span><span class="tc">「我的教學或許有些嚴謹，但這份嚴謹源自於關懷，以及對每一位練習者成長潛能的信任。」</span><span class="en">“While my approach may be firm at times, it is guided by care and a genuine belief in each individual’s potential for growth.”</span></p><footer>Ting Ting</footer></blockquote></div></section>
-  <figure class="wide-photo among"><img src="assets/cam-among.jpg?v=2" alt="Ting Ting practising in a row of students" width="2400" height="1255" loading="lazy"></figure>
+  <figure class="wide-photo among"><img src="assets/cam-among.jpg?v=3" alt="Ting Ting practising in a row of students" width="2400" height="1255" loading="lazy"></figure>
   <section class="sec"><div class="wrap about-grid">
     <div class="prose">
       <div class="tc lang-block">
@@ -1202,6 +1208,8 @@ a.post.post-row:hover{transform:none;box-shadow:none}
     </aside>
   </div></section>
 
+  <div class="wrap now-pair rv"><figure style="--r:1.25"><img src="assets/now-look.jpg" alt="Ting Ting looking up, December 2026" width="1650" height="1320" loading="lazy"></figure><figure style="--r:.8"><img src="assets/now-laugh.jpg" alt="Ting Ting laughing in the studio, December 2026" width="1300" height="1625" loading="lazy"></figure></div>
+
   <section class="next"><a href="#/lineage"><div class="wrap"><span class="kicker"><span class="zh">接着看</span><span class="tc">接著看</span><span class="en">Next</span></span><span class="nq"><span class="zh">她的老师，又是跟谁学的？</span><span class="tc">她的老師，又是跟誰學的？</span><span class="en">Who taught her teachers?</span></span><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></div></a></section>
 </section>
 
@@ -1296,7 +1304,9 @@ a.post.post-row:hover{transform:none;box-shadow:none}
     <div class="note-box"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="10" cy="10" r="8"/><path d="M10 6v5M10 14h.01"/></svg><p><span class="zh">所有课程都是上完课再付款，不用预付，也不收订金。</span><span class="tc">所有課程都是上完課再付款，不用預付，也不收訂金。</span><span class="en">All classes are paid after class. No prepayment, no deposit.</span></p></div>
   </div></section>
 
-  <section class="sec" id="first" style="padding-top:0" aria-labelledby="h-first">
+  <figure class="wide-photo now-band"><img src="assets/now-open.jpg" alt="Ting Ting with both arms open wide, December 2026" width="2600" height="1300" loading="lazy"></figure>
+
+  <section class="sec" id="first" aria-labelledby="h-first">
     <div class="wrap">
       <div class="rv">
         <h2 id="h-first"><span class="zh">第一次来上课</span><span class="tc">第一次來上課</span><span class="en">Your first class</span></h2>
