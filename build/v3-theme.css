@@ -305,16 +305,7 @@ a.post.post-row:hover{transform:none;box-shadow:none}
 }
 
 /* About: tall photos */
-.tall-sec{padding:88px 0 0}
-.tall{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:40px}
-.tall img{display:block;width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;filter:saturate(.82) sepia(.06) contrast(1.03)}
-.tall b{display:block;margin-top:18px;font-family:var(--disp);font-weight:400;font-size:26px;line-height:1.3}
-@media (max-width:900px){.tall{gap:18px}.tall b{font-size:22px}}
 @media (max-width:620px){
-  .tall-sec{padding:40px 0 0}
-  .tall{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;margin:0 -20px;padding:0 20px;scroll-padding:0 20px;scrollbar-width:none}
-  .tall::-webkit-scrollbar{display:none}
-  .tall li{flex:0 0 74%;scroll-snap-align:start}
 }
 
 /* Home: tall photos */
@@ -451,4 +442,7 @@ a.post.post-row:hover{transform:none;box-shadow:none}
 .about-top .lede{line-height:1.8}
 .tease{margin:8px 0 0;font-size:16px;line-height:1.7;color:var(--ink-3);max-width:none}
 .chap[open] .tease{display:none}
-.say-sec+.tall-sec{padding-top:0}
+
+.wide-photo.among img{object-position:22% 15%}
+.tb-photo img{filter:saturate(.58) sepia(.1) contrast(.97)}
+.tb-vanessa img{filter:saturate(.72) sepia(.14)}

@@ -771,16 +771,7 @@ a.post.post-row:hover{transform:none;box-shadow:none}
 }
 
 /* About: tall photos */
-.tall-sec{padding:88px 0 0}
-.tall{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:40px}
-.tall img{display:block;width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;filter:saturate(.82) sepia(.06) contrast(1.03)}
-.tall b{display:block;margin-top:18px;font-family:var(--disp);font-weight:400;font-size:26px;line-height:1.3}
-@media (max-width:900px){.tall{gap:18px}.tall b{font-size:22px}}
 @media (max-width:620px){
-  .tall-sec{padding:40px 0 0}
-  .tall{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;margin:0 -20px;padding:0 20px;scroll-padding:0 20px;scrollbar-width:none}
-  .tall::-webkit-scrollbar{display:none}
-  .tall li{flex:0 0 74%;scroll-snap-align:start}
 }
 
 /* Home: tall photos */
@@ -917,7 +908,10 @@ a.post.post-row:hover{transform:none;box-shadow:none}
 .about-top .lede{line-height:1.8}
 .tease{margin:8px 0 0;font-size:16px;line-height:1.7;color:var(--ink-3);max-width:none}
 .chap[open] .tease{display:none}
-.say-sec+.tall-sec{padding-top:0}
+
+.wide-photo.among img{object-position:22% 15%}
+.tb-photo img{filter:saturate(.58) sepia(.1) contrast(.97)}
+.tb-vanessa img{filter:saturate(.72) sepia(.14)}
 
 </style>
 </head>
@@ -998,7 +992,7 @@ a.post.post-row:hover{transform:none;box-shadow:none}
 
   <section class="sec teacher-sec" aria-labelledby="h-teacher">
     <div class="wrap split">
-      <figure class="media port rv" style="margin:0"><img src="assets/teacher-open.jpg?v=2" alt="Ting Ting standing tall with her arms open, looking ahead" loading="lazy"></figure>
+      <figure class="media port rv" style="margin:0"><img src="assets/cam-speak.jpg" alt="Ting Ting speaking to her students by the studio window" loading="lazy"></figure>
       <div class="rv">
         <p class="kicker"><span class="zh">你的老师 · Ting Ting</span><span class="en">Your teacher · Ting Ting</span></p>
         <h2 id="h-teacher" class="ask"><span class="zh">一位打击乐演奏者，<br>为什么走进瑜伽教室？</span><span class="en">What brings a percussionist to a yoga mat?</span></h2>
@@ -1054,11 +1048,11 @@ a.post.post-row:hover{transform:none;box-shadow:none}
       <p><span class="zh">艾扬格瑜伽由印度瑜伽大师 B.K.S. 艾扬格（1918–2014）在浦那创立，是世界上练习最广的瑜伽体系之一。它的特点是<strong>精准的身体排列</strong>、<strong>辅具的使用</strong>、<strong>有顺序的课程编排</strong>和<strong>较长的体式停留</strong>。</span><span class="en">Iyengar yoga was developed by B.K.S. Iyengar (1918–2014) in Pune, India, and is one of the most widely practised yoga methods in the world. It is known for <strong>precise alignment</strong>, <strong>the use of props</strong>, <strong>carefully sequenced classes</strong> and <strong>holding poses for longer</strong>.</span></p>
       <p><span class="zh">因为有辅具帮助，不同年龄、不同身体条件的人都能练。辅具需要固定放在一个地方，所以老师的课都在固定的教室上。</span><span class="en">Because props adapt each pose, people of every age and body can practise. The props need a permanent home, which is why classes are held in set locations.</span></p>
   </div>
-      <img class="ic-bolster" src="assets/detail-bolster.jpg" alt="A relaxed hand on the floor beside a yellow bolster" width="1400" height="933" loading="lazy">
+      <img class="ic-bolster" src="assets/detail-bolster.jpg?v=2" alt="A relaxed hand on the floor beside a yellow bolster" width="1400" height="933" loading="lazy">
     </div>
     <div class="ic-r">
-      <img class="ic-blocks" src="assets/detail-blocks.jpg" alt="A hand resting on a cork yoga block, sunlight across the mat" width="960" height="1200" loading="lazy">
-      <img class="ic-arm" src="assets/detail-arm.jpg" alt="An outstretched arm against a pale wall in soft light" width="1000" height="667" loading="lazy">
+      <img class="ic-blocks" src="assets/detail-blocks.jpg?v=2" alt="A hand resting on a cork yoga block, sunlight across the mat" width="960" height="1200" loading="lazy">
+      <img class="ic-arm" src="assets/detail-arm.jpg?v=2" alt="An outstretched arm against a pale wall in soft light" width="1000" height="667" loading="lazy">
     </div>
   </div></section>
   <section class="sec" style="padding-top:0" aria-labelledby="h-iy">
@@ -1087,11 +1081,7 @@ a.post.post-row:hover{transform:none;box-shadow:none}
     <p class="lede"><span class="zh">打击乐演奏者<br>音乐教育工作者<br>认证艾扬格瑜伽老师</span><span class="en">Percussionist<br>Music educator<br>Certified Iyengar Yoga Teacher</span></p>
   </div></div>
   <section class="sec say-sec"><div class="wrap"><blockquote class="say rv"><p><span class="zh">“我的教学或许有些严谨，但这份严谨源自于关怀，以及对每一位练习者成长潜能的信任。”</span><span class="en">“While my approach may be firm at times, it is guided by care and a genuine belief in each individual’s potential for growth.”</span></p><footer>Ting Ting</footer></blockquote></div></section>
-  <section class="tall-sec"><div class="wrap"><ul class="tall">
-    <li><img src="assets/cam-aware.jpg?v=2" alt="Ting Ting looking down in class" width="880" height="1100"><b><span class="zh">觉察</span><span class="en">Awareness</span></b></li>
-    <li><img src="assets/pose-sideangle.jpg?v=2" alt="Ting Ting looking up as she practises" width="960" height="1200"><b><span class="zh">精准</span><span class="en">Precision</span></b></li>
-    <li><img src="assets/pose-backbend.jpg" alt="Ting Ting practising on her mat with a bolster beside her" width="960" height="1200"><b><span class="zh">韧性</span><span class="en">Resilience</span></b></li>
-  </ul></div></section>
+  <figure class="wide-photo among"><img src="assets/cam-among.jpg?v=2" alt="Ting Ting practising in a row of students" width="2400" height="1255" loading="lazy"></figure>
   <section class="sec"><div class="wrap about-grid">
     <div class="prose">
       <div class="tc lang-block">
