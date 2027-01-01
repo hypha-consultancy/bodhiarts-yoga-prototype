@@ -444,5 +444,4 @@ a.post.post-row:hover{transform:none;box-shadow:none}
 .chap[open] .tease{display:none}
 
 .wide-photo.among img{object-position:22% 15%}
-.tb-photo img{filter:saturate(.58) sepia(.1) contrast(.97)}
-.tb-vanessa img{filter:saturate(.72) sepia(.14)}
+.tb-photo img,.tb-vanessa img,.iy-collage img{filter:none}
