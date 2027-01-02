@@ -912,11 +912,14 @@ a.post.post-row:hover{transform:none;box-shadow:none}
 .wide-photo.among img{object-position:22% 15%}
 .tb-photo img,.tb-vanessa img,.iy-collage img{filter:none}
 
-.now-pair{display:flex;gap:24px;padding-bottom:110px}
-.now-pair figure{flex:var(--r) 1 0;margin:0;min-width:0}
-.now-pair img{display:block;width:100%;height:auto}
 .wide-photo.now-band img{object-position:50% 20%;filter:none}
-@media (max-width:760px){.now-pair{flex-direction:column;gap:14px;padding-bottom:64px}.now-pair figure{flex:none}}
+.now-close{position:relative;overflow:hidden;background:var(--bg);height:min(86vh,800px);min-height:560px;display:flex;align-items:center}
+.now-close>img{position:absolute;right:0;bottom:0;height:100%;width:auto}
+.now-close .wrap{position:relative;width:100%}
+.now-close blockquote{margin:0;padding:0;border:0;max-width:min(46%,540px)}
+.now-close blockquote p{font-family:var(--disp);font-size:clamp(23px,2.5vw,36px);line-height:1.75;color:var(--ink);margin:0 0 24px;max-width:none}
+.now-close footer{font-size:13px;letter-spacing:.18em;color:var(--ink-3);background:none;padding:0;border:0}
+@media (max-width:900px){.now-close{display:block;height:auto;min-height:0;padding-top:8px}.now-close>img{position:static;display:block;width:100%;height:auto;margin-top:-26px}.now-close{display:flex;flex-direction:column}.now-close .wrap{order:-1;z-index:1}.now-close blockquote{max-width:none}}
 
 </style>
 </head>
@@ -1208,7 +1211,7 @@ a.post.post-row:hover{transform:none;box-shadow:none}
     </aside>
   </div></section>
 
-  <div class="wrap now-pair rv"><figure style="--r:1.25"><img src="assets/now-look.jpg" alt="Ting Ting looking up, December 2026" width="1650" height="1320" loading="lazy"></figure><figure style="--r:.8"><img src="assets/now-laugh.jpg" alt="Ting Ting laughing in the studio, December 2026" width="1300" height="1625" loading="lazy"></figure></div>
+  <section class="now-close"><img src="assets/now-laugh.jpg?v=2" alt="Ting Ting laughing, one arm stretched out" width="1300" height="1625" loading="lazy"><div class="wrap"><blockquote class="rv"><p><span class="zh">“当我们的内在拥有平静，这份平静也将自然地向外延伸，影响我们身边的人与世界。”</span><span class="en">“When we cultivate peace within ourselves, that peace can naturally extend into the world around us.”</span></p><footer>Ting Ting</footer></blockquote></div></section>
 
   <section class="next"><a href="#/lineage"><div class="wrap"><span class="kicker"><span class="zh">接着看</span><span class="en">Next</span></span><span class="nq"><span class="zh">她的老师，又是跟谁学的？</span><span class="en">Who taught her teachers?</span></span><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></div></a></section>
 </section>
